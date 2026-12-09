@@ -1,0 +1,202 @@
+{
+  "schema": "cyrcs-sha256-manifest/1.0",
+  "file_count": 49,
+  "files": {
+    "data/panel_a_prefix_summaries.json": {
+      "sha256": "c33dec16037696c7eb59256bd987ae54fa2883a0331ba31c0b74599ca5e770b9",
+      "bytes": 12937
+    },
+    "data/panel_d_generated_topologies/extra/K4_Y2_2batch60/instance.json": {
+      "sha256": "f769a2646dc0ede3c44f8f781ada0ef8b984906ed7439cb259c98846ff03564b",
+      "bytes": 94826
+    },
+    "data/panel_d_generated_topologies/extra/K4_Y2_2batch60/topology_meta.json": {
+      "sha256": "9e4cfe9b518cc6710353ba9c31658712c5f6c0b7ff0dc633f8a9372ddf54dee0",
+      "bytes": 225
+    },
+    "data/panel_d_generated_topologies/extra/gap5_reverse/instance.json": {
+      "sha256": "75d3ceb07b021d38492a6faa80aaf120ba08ad76adcd6411a6a8939144223ab3",
+      "bytes": 20771
+    },
+    "data/panel_d_generated_topologies/extra/gap5_reverse/topology_meta.json": {
+      "sha256": "cd288d8be14e2469b764569ce7673c4e06c733a4e46b50343f9246a503780eb1",
+      "bytes": 220
+    },
+    "data/panel_d_generated_topologies/extra/gap5_zoned/instance.json": {
+      "sha256": "9d9b1d79660d51b81f0c3d217f46f4531928662dde074befd9d703f4653666e2",
+      "bytes": 58189
+    },
+    "data/panel_d_generated_topologies/extra/gap5_zoned/topology_meta.json": {
+      "sha256": "68aea8a9b832531a5b9eaa2c815b946f100ce036303a7da83df950ffaa445cd7",
+      "bytes": 226
+    },
+    "data/panel_d_generated_topologies/extra/validator_reverse/instance.json": {
+      "sha256": "75d3ceb07b021d38492a6faa80aaf120ba08ad76adcd6411a6a8939144223ab3",
+      "bytes": 20771
+    },
+    "data/panel_d_generated_topologies/extra/validator_reverse/topology_meta.json": {
+      "sha256": "cd288d8be14e2469b764569ce7673c4e06c733a4e46b50343f9246a503780eb1",
+      "bytes": 220
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K3_Y2_tan15_med/instance.json": {
+      "sha256": "107dc9ce982ebe76eb898950a6a17fb15fbf6b4dc59cdb02486dfc016884ca25",
+      "bytes": 57788
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K3_Y2_tan15_med/topology_meta.json": {
+      "sha256": "4a14203f1b06edca22bc56f0c2faf9cfbe79ec0e9308ce7dced32be08951b8b3",
+      "bytes": 225
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan05_med/instance.json": {
+      "sha256": "4e415c6d109c61a5b1f348daef1411d185a118d76721645ea2537fff6d1b0cf0",
+      "bytes": 57937
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan05_med/topology_meta.json": {
+      "sha256": "94c1a1738f28959207a6813325daa992f0a668131485b09eb10384b1e46ec246",
+      "bytes": 225
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan15_loose/instance.json": {
+      "sha256": "452e2b83ff140461b5c563c2c2a46a16acb7fae0cd0aa73023a7da1080fad733",
+      "bytes": 57933
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan15_loose/topology_meta.json": {
+      "sha256": "367aeda7a15339a07f61b449226e71c647941853728d7038e867f37203e573b1",
+      "bytes": 224
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan15_med/instance.json": {
+      "sha256": "8515bd82fd6af11e77f0e87b20c2c91253c34c3327ee07af9e6d42217e4742ff",
+      "bytes": 57925
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan15_med/topology_meta.json": {
+      "sha256": "9e4cfe9b518cc6710353ba9c31658712c5f6c0b7ff0dc633f8a9372ddf54dee0",
+      "bytes": 225
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan15_tight/instance.json": {
+      "sha256": "d992ecf3e008a9013ca23ae3f28cacc667990cfcaaa60692ee625f44e1440fc5",
+      "bytes": 57913
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan15_tight/topology_meta.json": {
+      "sha256": "9f15eb9e92f4f9ddeaa6a1b1deaa0b12bbf557761209cf1842c33c15a7dee1c8",
+      "bytes": 224
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan25_med/instance.json": {
+      "sha256": "a4fddcd707e67b31c637d4adb296e5819704bfac4f59866df161379828b6b158",
+      "bytes": 57931
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y2_tan25_med/topology_meta.json": {
+      "sha256": "8062469c94c3f0cc7b73f9de01bc3f5e83b6c8b6cdf03da8580deca91ed4f649",
+      "bytes": 225
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y3_tan15_med/instance.json": {
+      "sha256": "606847629df92ae2f02f66e8a37e9a1e2da757e3d5b0f7d09f7de89f3265fecb",
+      "bytes": 57919
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K4_Y3_tan15_med/topology_meta.json": {
+      "sha256": "44ecd428115a885867d5f0d0edc781b20837295b88bb1fe30209ac6d0067a0db",
+      "bytes": 226
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K5_Y2_tan15_med/instance.json": {
+      "sha256": "d17b91a1b428cb71ca22887e3578184cc6ba17a3634471e8ec0e41ca0f799df0",
+      "bytes": 58050
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K5_Y2_tan15_med/topology_meta.json": {
+      "sha256": "79bb1d03695893de8599042695889d5e066d94ad0ab3f5068e0894d71749fff5",
+      "bytes": 226
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K5_Y3_tan15_med/instance.json": {
+      "sha256": "d9c400bb0ba982fe98ea0eed526c4da205778cadbfd2af6e66dfdc7b506b3029",
+      "bytes": 58062
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K5_Y3_tan15_med/topology_meta.json": {
+      "sha256": "b062fec8c1a4f9a0e4a37ddcde1b51fb06d8cbf2a2d6700fc1f2287ed54f09c9",
+      "bytes": 226
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K5_Y3_tan25_med/instance.json": {
+      "sha256": "369a209da26e2b539999838b1049395b94ecd99121a0960334015065eece9789",
+      "bytes": 58059
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K5_Y3_tan25_med/topology_meta.json": {
+      "sha256": "05855070e70e6b7bc6955dfa67ddcf0f24f8c0d4f86394c0cb2f6568c666ecf3",
+      "bytes": 226
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K6_Y2_tan15_med/instance.json": {
+      "sha256": "3eb8b05792ea8e2792d011820b4796ced990b29a178c2b97166e384bff76a9d3",
+      "bytes": 58197
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K6_Y2_tan15_med/topology_meta.json": {
+      "sha256": "f9d5b326e0d4b2c2c1a78c1b59bb5bc4c08face669278aa6300915f66ff729bd",
+      "bytes": 226
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K6_Y3_tan15_multigate/instance.json": {
+      "sha256": "8738e2ab8faadf9dcda4bd2f464f8328ed4112c29425d33d30ea1b814476bdb7",
+      "bytes": 58196
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K6_Y3_tan15_multigate/topology_meta.json": {
+      "sha256": "1a4bbfe827115906c9bf21eb2c58cc2ff6a8273f192b3ad4b346d4bc2976dbfb",
+      "bytes": 226
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K6_Y3_tan15_zoned/instance.json": {
+      "sha256": "9d9b1d79660d51b81f0c3d217f46f4531928662dde074befd9d703f4653666e2",
+      "bytes": 58189
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K6_Y3_tan15_zoned/topology_meta.json": {
+      "sha256": "68aea8a9b832531a5b9eaa2c815b946f100ce036303a7da83df950ffaa445cd7",
+      "bytes": 226
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K6_Y3_tan25_tight/instance.json": {
+      "sha256": "937180154882f49c94f94a9f79adeec2757e33e710d12a1115aa84b4f2ab3807",
+      "bytes": 58185
+    },
+    "data/panel_d_generated_topologies/multi_topology_suite/K6_Y3_tan25_tight/topology_meta.json": {
+      "sha256": "13ed83bdeb6a618b27c071170c7254e87eff25af181738bc7544320a3ebd4918",
+      "bytes": 225
+    },
+    "data/panel_d_transfer_summary.json": {
+      "sha256": "fca334d315f3ba9fca6eeab6ee49ce3606b22ba7606a62f26d24a63a2360e1cf",
+      "bytes": 328203
+    },
+    "data/panel_e_exact_bounds/L2_joint_certificates.json.gz": {
+      "sha256": "2619240db5d775f30d5f258ed7b41e970b0e6ee7ef6afbe3e9d986acebdfeb25",
+      "bytes": 252863
+    },
+    "data/panel_e_exact_bounds/all_base_model_M_ranges.json": {
+      "sha256": "d98664d097511b4da4f130e90a058434c2ac14e6a00d4759dca0282dbdeafeba",
+      "bytes": 7164
+    },
+    "data/panel_e_exact_bounds/exact_results.json": {
+      "sha256": "ee0cbc77974531171ca442ada99a61fee8504af67211f1aa09beb9dca1814585",
+      "bytes": 144752
+    },
+    "data/panel_e_exact_bounds/multi_results.json": {
+      "sha256": "368655d3d1810fafbbc7d68a8738e29fbd033353a5e09759a3c4abf8fabf2426",
+      "bytes": 35200
+    },
+    "data/panel_e_exact_bounds/panel_e_summary.json": {
+      "sha256": "4a353b3d060336a4240f999e9ff83d2b4fd95264bb99cb9a58959cec69262d6d",
+      "bytes": 8452
+    },
+    "data/panel_e_exact_bounds/probe_results.json": {
+      "sha256": "426448a88e884edc1bea4623b8b3f4eebc5fde93568dce93a2347420ba17549b",
+      "bytes": 12150
+    },
+    "data/panel_e_exact_bounds/rolling_round_headroom.json": {
+      "sha256": "8d281aca5562b2365366f3d70be2e6fc10733e50b4e5f13975d7eff876f3ab3c",
+      "bytes": 15868
+    },
+    "data/panel_e_exact_bounds/scaling_pool_new_footprints.json": {
+      "sha256": "c7f88d3448e35573a137473c71e8120a59b6a07fbf73a2e495e4224233aaf3e2",
+      "bytes": 627
+    },
+    "data/panel_e_exact_bounds/scaling_results.json": {
+      "sha256": "ba2f5d0d11832e7d8bee91b03db9144f0b860f4eb7a178df9165aa8985d0ee0d",
+      "bytes": 200950
+    },
+    "data/panel_e_exact_bounds/tight_physical_lower_bounds.json": {
+      "sha256": "6f69143e5b4bca2a41917efd9ee640abd331afc818b85c995a0e8e4399c8edee",
+      "bytes": 74674
+    },
+    "data/panels_abc_sanitized.json": {
+      "sha256": "2ca6e5cbe20b5d7115d5b1e75572aca05c67187392726c96cf9ae637c81e49a1",
+      "bytes": 9305219
+    }
+  }
+}
