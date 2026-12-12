@@ -1,6 +1,6 @@
 {
   "schema": "cyrcs-sha256-manifest/1.0",
-  "file_count": 49,
+  "file_count": 52,
   "files": {
     "data/panel_a_prefix_summaries.json": {
       "sha256": "c33dec16037696c7eb59256bd987ae54fa2883a0331ba31c0b74599ca5e770b9",
@@ -197,6 +197,18 @@
     "data/panels_abc_sanitized.json": {
       "sha256": "2ca6e5cbe20b5d7115d5b1e75572aca05c67187392726c96cf9ae637c81e49a1",
       "bytes": 9305219
+    },
+    "data/panel_e_exact_bounds/restricted_endpoints.json": {
+      "sha256": "1ba99e839b61dbc02ec9751aa0245c2f79c7db064980d0b5897c2d180dbf6c7f",
+      "bytes": 4307
+    },
+    "data/reveal_clock.json": {
+      "sha256": "e419e632568cb24ab686ff4a7366de6de83ece8b2e79253d3a6c85cf4cd56b2c",
+      "bytes": 17653
+    },
+    "data/horizon_wip.json": {
+      "sha256": "0589cb5fe87e9637379ff819deac462f6c278c5c1a7876d94946d0e25340d402",
+      "bytes": 43580
     }
   }
 }

@@ -1,0 +1,217 @@
+{
+  "allow_preposition": false,
+  "cases": [
+    {
+      "pool": "Pool 1",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 4410757000000
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 4410757000000
+        }
+      ]
+    },
+    {
+      "pool": "Pool 2",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 4410757000000
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 4410757000000
+        }
+      ]
+    },
+    {
+      "pool": "Pool 3",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 4410757000000
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 4410757000000
+        }
+      ]
+    },
+    {
+      "pool": "Pool 4",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 10159727469363
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 10159727469363
+        }
+      ]
+    },
+    {
+      "pool": "Pool 5",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 15501626828177
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 15501626828177
+        }
+      ]
+    },
+    {
+      "pool": "Pool 6",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 21228771530717
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 21228771530717
+        }
+      ]
+    },
+    {
+      "pool": "Pool 7",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 21228771530717
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 21228771530717
+        }
+      ]
+    },
+    {
+      "pool": "Pool 8",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 25159155134439
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 25159155134439
+        }
+      ]
+    },
+    {
+      "pool": "Pool 9",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 28707855116178
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 28707855116178
+        }
+      ]
+    },
+    {
+      "pool": "Pool 10",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 33313889107181
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 33313889107181
+        }
+      ]
+    },
+    {
+      "pool": "Pool 11",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 33313889107181
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 33313889107181
+        }
+      ]
+    },
+    {
+      "pool": "Pool 12",
+      "runs": [
+        {
+          "presolve": true,
+          "audit_passed": true,
+          "J0_us": 37362270471482
+        },
+        {
+          "presolve": false,
+          "audit_passed": true,
+          "J0_us": 37362270471482
+        }
+      ]
+    }
+  ],
+  "timing_refinements": [
+    {
+      "pool": 6,
+      "advance_us": 1685822,
+      "leg_us": 2425000000,
+      "closing_fraction": [
+        25787346,
+        48488185
+      ],
+      "speed_floor_us": 773620380,
+      "original_gap_us": 1291367300,
+      "new_gap_us": 1289681478,
+      "J0_us": 21228769844895,
+      "audit_passed": true,
+      "one_us_earlier": "rail_order_violation"
+    },
+    {
+      "pool": 7,
+      "advance_us": 1685822,
+      "leg_us": 2425000000,
+      "closing_fraction": [
+        25787346,
+        48488185
+      ],
+      "speed_floor_us": 773620380,
+      "original_gap_us": 1291367300,
+      "new_gap_us": 1289681478,
+      "J0_us": 21228769844895,
+      "audit_passed": true,
+      "one_us_earlier": "rail_order_violation"
+    }
+  ]
+}

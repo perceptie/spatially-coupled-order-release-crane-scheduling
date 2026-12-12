@@ -1,0 +1,1002 @@
+[
+  {
+    "scenario": "S1",
+    "policy": "PR",
+    "seed": 17,
+    "first_in_success_ms": 263,
+    "prior_ms": [],
+    "total_ms": 263
+  },
+  {
+    "scenario": "S1",
+    "policy": "PR",
+    "seed": 42,
+    "first_in_success_ms": 394,
+    "prior_ms": [],
+    "total_ms": 394
+  },
+  {
+    "scenario": "S1",
+    "policy": "PR",
+    "seed": 73,
+    "first_in_success_ms": 1632,
+    "prior_ms": [],
+    "total_ms": 1632
+  },
+  {
+    "scenario": "S1",
+    "policy": "PR",
+    "seed": 101,
+    "first_in_success_ms": 1661,
+    "prior_ms": [],
+    "total_ms": 1661
+  },
+  {
+    "scenario": "S1",
+    "policy": "PR",
+    "seed": 202,
+    "first_in_success_ms": 71,
+    "prior_ms": [
+      245,
+      276,
+      264,
+      255,
+      301
+    ],
+    "total_ms": 1412
+  },
+  {
+    "scenario": "S1",
+    "policy": "PR",
+    "seed": 303,
+    "first_in_success_ms": 846,
+    "prior_ms": [],
+    "total_ms": 846
+  },
+  {
+    "scenario": "S1",
+    "policy": "PR",
+    "seed": 404,
+    "first_in_success_ms": 3754,
+    "prior_ms": [],
+    "total_ms": 3754
+  },
+  {
+    "scenario": "S1",
+    "policy": "PR",
+    "seed": 505,
+    "first_in_success_ms": 3693,
+    "prior_ms": [],
+    "total_ms": 3693
+  },
+  {
+    "scenario": "S1",
+    "policy": "LEGACY_BEAM",
+    "seed": 17,
+    "first_in_success_ms": 5536,
+    "prior_ms": [],
+    "total_ms": 5536
+  },
+  {
+    "scenario": "S1",
+    "policy": "LEGACY_BEAM",
+    "seed": 42,
+    "first_in_success_ms": 14506,
+    "prior_ms": [],
+    "total_ms": 14506
+  },
+  {
+    "scenario": "S1",
+    "policy": "LEGACY_BEAM",
+    "seed": 73,
+    "first_in_success_ms": 4503,
+    "prior_ms": [],
+    "total_ms": 4503
+  },
+  {
+    "scenario": "S1",
+    "policy": "LEGACY_BEAM",
+    "seed": 101,
+    "first_in_success_ms": 3386,
+    "prior_ms": [],
+    "total_ms": 3386
+  },
+  {
+    "scenario": "S1",
+    "policy": "LEGACY_BEAM",
+    "seed": 202,
+    "first_in_success_ms": 7774,
+    "prior_ms": [],
+    "total_ms": 7774
+  },
+  {
+    "scenario": "S1",
+    "policy": "LEGACY_BEAM",
+    "seed": 303,
+    "first_in_success_ms": 3175,
+    "prior_ms": [],
+    "total_ms": 3175
+  },
+  {
+    "scenario": "S1",
+    "policy": "LEGACY_BEAM",
+    "seed": 404,
+    "first_in_success_ms": 69,
+    "prior_ms": [],
+    "total_ms": 69
+  },
+  {
+    "scenario": "S1",
+    "policy": "LEGACY_BEAM",
+    "seed": 505,
+    "first_in_success_ms": 10144,
+    "prior_ms": [],
+    "total_ms": 10144
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO",
+    "seed": 17,
+    "first_in_success_ms": 38,
+    "prior_ms": [],
+    "total_ms": 38
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO",
+    "seed": 42,
+    "first_in_success_ms": 48,
+    "prior_ms": [],
+    "total_ms": 48
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO",
+    "seed": 73,
+    "first_in_success_ms": 45,
+    "prior_ms": [],
+    "total_ms": 45
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO",
+    "seed": 101,
+    "first_in_success_ms": 40,
+    "prior_ms": [],
+    "total_ms": 40
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO",
+    "seed": 202,
+    "first_in_success_ms": 55,
+    "prior_ms": [],
+    "total_ms": 55
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO",
+    "seed": 303,
+    "first_in_success_ms": 47,
+    "prior_ms": [],
+    "total_ms": 47
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO",
+    "seed": 404,
+    "first_in_success_ms": 36,
+    "prior_ms": [
+      54,
+      26,
+      25
+    ],
+    "total_ms": 141
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO",
+    "seed": 505,
+    "first_in_success_ms": 81,
+    "prior_ms": [],
+    "total_ms": 81
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO_PGB++",
+    "seed": 17,
+    "first_in_success_ms": 70,
+    "prior_ms": [],
+    "total_ms": 70
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO_PGB++",
+    "seed": 42,
+    "first_in_success_ms": 35,
+    "prior_ms": [],
+    "total_ms": 35
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO_PGB++",
+    "seed": 73,
+    "first_in_success_ms": 53,
+    "prior_ms": [],
+    "total_ms": 53
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO_PGB++",
+    "seed": 101,
+    "first_in_success_ms": 39,
+    "prior_ms": [],
+    "total_ms": 39
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO_PGB++",
+    "seed": 202,
+    "first_in_success_ms": 39,
+    "prior_ms": [],
+    "total_ms": 39
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO_PGB++",
+    "seed": 303,
+    "first_in_success_ms": 59,
+    "prior_ms": [],
+    "total_ms": 59
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO_PGB++",
+    "seed": 404,
+    "first_in_success_ms": 39,
+    "prior_ms": [],
+    "total_ms": 39
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO_PGB++",
+    "seed": 505,
+    "first_in_success_ms": 57,
+    "prior_ms": [],
+    "total_ms": 57
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO++",
+    "seed": 17,
+    "first_in_success_ms": 40,
+    "prior_ms": [],
+    "total_ms": 40
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO++",
+    "seed": 42,
+    "first_in_success_ms": 95,
+    "prior_ms": [],
+    "total_ms": 95
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO++",
+    "seed": 73,
+    "first_in_success_ms": 33,
+    "prior_ms": [],
+    "total_ms": 33
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO++",
+    "seed": 101,
+    "first_in_success_ms": 46,
+    "prior_ms": [],
+    "total_ms": 46
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO++",
+    "seed": 202,
+    "first_in_success_ms": 58,
+    "prior_ms": [],
+    "total_ms": 58
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO++",
+    "seed": 303,
+    "first_in_success_ms": 74,
+    "prior_ms": [],
+    "total_ms": 74
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO++",
+    "seed": 404,
+    "first_in_success_ms": 53,
+    "prior_ms": [],
+    "total_ms": 53
+  },
+  {
+    "scenario": "S1",
+    "policy": "CSCO++",
+    "seed": 505,
+    "first_in_success_ms": 35,
+    "prior_ms": [],
+    "total_ms": 35
+  },
+  {
+    "scenario": "S2",
+    "policy": "PR",
+    "seed": 17,
+    "first_in_success_ms": 3857,
+    "prior_ms": [],
+    "total_ms": 3857
+  },
+  {
+    "scenario": "S2",
+    "policy": "PR",
+    "seed": 42,
+    "first_in_success_ms": 2805,
+    "prior_ms": [],
+    "total_ms": 2805
+  },
+  {
+    "scenario": "S2",
+    "policy": "PR",
+    "seed": 73,
+    "first_in_success_ms": 2264,
+    "prior_ms": [],
+    "total_ms": 2264
+  },
+  {
+    "scenario": "S2",
+    "policy": "PR",
+    "seed": 101,
+    "first_in_success_ms": 752,
+    "prior_ms": [],
+    "total_ms": 752
+  },
+  {
+    "scenario": "S2",
+    "policy": "PR",
+    "seed": 202,
+    "first_in_success_ms": 44,
+    "prior_ms": [
+      638,
+      579,
+      541,
+      532,
+      613
+    ],
+    "total_ms": 2947
+  },
+  {
+    "scenario": "S2",
+    "policy": "PR",
+    "seed": 303,
+    "first_in_success_ms": 7220,
+    "prior_ms": [],
+    "total_ms": 7220
+  },
+  {
+    "scenario": "S2",
+    "policy": "PR",
+    "seed": 404,
+    "first_in_success_ms": 2950,
+    "prior_ms": [],
+    "total_ms": 2950
+  },
+  {
+    "scenario": "S2",
+    "policy": "PR",
+    "seed": 505,
+    "first_in_success_ms": 59,
+    "prior_ms": [
+      4346,
+      4124,
+      4357,
+      4138
+    ],
+    "total_ms": 17024
+  },
+  {
+    "scenario": "S2",
+    "policy": "LEGACY_BEAM",
+    "seed": 17,
+    "first_in_success_ms": 37,
+    "prior_ms": [],
+    "total_ms": 37
+  },
+  {
+    "scenario": "S2",
+    "policy": "LEGACY_BEAM",
+    "seed": 42,
+    "first_in_success_ms": 6011,
+    "prior_ms": [],
+    "total_ms": 6011
+  },
+  {
+    "scenario": "S2",
+    "policy": "LEGACY_BEAM",
+    "seed": 73,
+    "first_in_success_ms": 34,
+    "prior_ms": [],
+    "total_ms": 34
+  },
+  {
+    "scenario": "S2",
+    "policy": "LEGACY_BEAM",
+    "seed": 101,
+    "first_in_success_ms": 6816,
+    "prior_ms": [],
+    "total_ms": 6816
+  },
+  {
+    "scenario": "S2",
+    "policy": "LEGACY_BEAM",
+    "seed": 202,
+    "first_in_success_ms": 8013,
+    "prior_ms": [],
+    "total_ms": 8013
+  },
+  {
+    "scenario": "S2",
+    "policy": "LEGACY_BEAM",
+    "seed": 303,
+    "first_in_success_ms": 86,
+    "prior_ms": [],
+    "total_ms": 86
+  },
+  {
+    "scenario": "S2",
+    "policy": "LEGACY_BEAM",
+    "seed": 404,
+    "first_in_success_ms": 16607,
+    "prior_ms": [],
+    "total_ms": 16607
+  },
+  {
+    "scenario": "S2",
+    "policy": "LEGACY_BEAM",
+    "seed": 505,
+    "first_in_success_ms": 3187,
+    "prior_ms": [],
+    "total_ms": 3187
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO",
+    "seed": 17,
+    "first_in_success_ms": 41,
+    "prior_ms": [],
+    "total_ms": 41
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO",
+    "seed": 42,
+    "first_in_success_ms": 40,
+    "prior_ms": [],
+    "total_ms": 40
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO",
+    "seed": 73,
+    "first_in_success_ms": 133,
+    "prior_ms": [],
+    "total_ms": 133
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO",
+    "seed": 101,
+    "first_in_success_ms": 118,
+    "prior_ms": [],
+    "total_ms": 118
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO",
+    "seed": 202,
+    "first_in_success_ms": 464,
+    "prior_ms": [],
+    "total_ms": 464
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO",
+    "seed": 303,
+    "first_in_success_ms": 43,
+    "prior_ms": [],
+    "total_ms": 43
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO",
+    "seed": 404,
+    "first_in_success_ms": 50,
+    "prior_ms": [
+      65,
+      39,
+      36
+    ],
+    "total_ms": 190
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO",
+    "seed": 505,
+    "first_in_success_ms": 73,
+    "prior_ms": [],
+    "total_ms": 73
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO_PGB++",
+    "seed": 17,
+    "first_in_success_ms": 52,
+    "prior_ms": [],
+    "total_ms": 52
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO_PGB++",
+    "seed": 42,
+    "first_in_success_ms": 53,
+    "prior_ms": [],
+    "total_ms": 53
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO_PGB++",
+    "seed": 73,
+    "first_in_success_ms": 35,
+    "prior_ms": [],
+    "total_ms": 35
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO_PGB++",
+    "seed": 101,
+    "first_in_success_ms": 40,
+    "prior_ms": [],
+    "total_ms": 40
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO_PGB++",
+    "seed": 202,
+    "first_in_success_ms": 235,
+    "prior_ms": [],
+    "total_ms": 235
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO_PGB++",
+    "seed": 303,
+    "first_in_success_ms": 39,
+    "prior_ms": [],
+    "total_ms": 39
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO_PGB++",
+    "seed": 404,
+    "first_in_success_ms": 55,
+    "prior_ms": [],
+    "total_ms": 55
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO_PGB++",
+    "seed": 505,
+    "first_in_success_ms": 60,
+    "prior_ms": [],
+    "total_ms": 60
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO++",
+    "seed": 17,
+    "first_in_success_ms": 74,
+    "prior_ms": [],
+    "total_ms": 74
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO++",
+    "seed": 42,
+    "first_in_success_ms": 35,
+    "prior_ms": [],
+    "total_ms": 35
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO++",
+    "seed": 73,
+    "first_in_success_ms": 28,
+    "prior_ms": [],
+    "total_ms": 28
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO++",
+    "seed": 101,
+    "first_in_success_ms": 39,
+    "prior_ms": [],
+    "total_ms": 39
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO++",
+    "seed": 202,
+    "first_in_success_ms": 32,
+    "prior_ms": [],
+    "total_ms": 32
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO++",
+    "seed": 303,
+    "first_in_success_ms": 73,
+    "prior_ms": [],
+    "total_ms": 73
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO++",
+    "seed": 404,
+    "first_in_success_ms": 38,
+    "prior_ms": [],
+    "total_ms": 38
+  },
+  {
+    "scenario": "S2",
+    "policy": "CSCO++",
+    "seed": 505,
+    "first_in_success_ms": 24,
+    "prior_ms": [],
+    "total_ms": 24
+  },
+  {
+    "scenario": "S3",
+    "policy": "PR",
+    "seed": 17,
+    "first_in_success_ms": 3073,
+    "prior_ms": [],
+    "total_ms": 3073
+  },
+  {
+    "scenario": "S3",
+    "policy": "PR",
+    "seed": 42,
+    "first_in_success_ms": 1623,
+    "prior_ms": [],
+    "total_ms": 1623
+  },
+  {
+    "scenario": "S3",
+    "policy": "PR",
+    "seed": 73,
+    "first_in_success_ms": 1480,
+    "prior_ms": [],
+    "total_ms": 1480
+  },
+  {
+    "scenario": "S3",
+    "policy": "PR",
+    "seed": 101,
+    "first_in_success_ms": 915,
+    "prior_ms": [],
+    "total_ms": 915
+  },
+  {
+    "scenario": "S3",
+    "policy": "PR",
+    "seed": 202,
+    "first_in_success_ms": 47,
+    "prior_ms": [
+      498,
+      609,
+      584,
+      585,
+      539
+    ],
+    "total_ms": 2862
+  },
+  {
+    "scenario": "S3",
+    "policy": "PR",
+    "seed": 303,
+    "first_in_success_ms": 7838,
+    "prior_ms": [],
+    "total_ms": 7838
+  },
+  {
+    "scenario": "S3",
+    "policy": "PR",
+    "seed": 404,
+    "first_in_success_ms": 2522,
+    "prior_ms": [],
+    "total_ms": 2522
+  },
+  {
+    "scenario": "S3",
+    "policy": "PR",
+    "seed": 505,
+    "first_in_success_ms": 1166,
+    "prior_ms": [],
+    "total_ms": 1166
+  },
+  {
+    "scenario": "S3",
+    "policy": "LEGACY_BEAM",
+    "seed": 17,
+    "first_in_success_ms": 6932,
+    "prior_ms": [],
+    "total_ms": 6932
+  },
+  {
+    "scenario": "S3",
+    "policy": "LEGACY_BEAM",
+    "seed": 42,
+    "first_in_success_ms": 25856,
+    "prior_ms": [],
+    "total_ms": 25856
+  },
+  {
+    "scenario": "S3",
+    "policy": "LEGACY_BEAM",
+    "seed": 73,
+    "first_in_success_ms": 2269,
+    "prior_ms": [],
+    "total_ms": 2269
+  },
+  {
+    "scenario": "S3",
+    "policy": "LEGACY_BEAM",
+    "seed": 101,
+    "first_in_success_ms": 7435,
+    "prior_ms": [],
+    "total_ms": 7435
+  },
+  {
+    "scenario": "S3",
+    "policy": "LEGACY_BEAM",
+    "seed": 202,
+    "first_in_success_ms": 10288,
+    "prior_ms": [],
+    "total_ms": 10288
+  },
+  {
+    "scenario": "S3",
+    "policy": "LEGACY_BEAM",
+    "seed": 303,
+    "first_in_success_ms": 79,
+    "prior_ms": [],
+    "total_ms": 79
+  },
+  {
+    "scenario": "S3",
+    "policy": "LEGACY_BEAM",
+    "seed": 404,
+    "first_in_success_ms": 11448,
+    "prior_ms": [],
+    "total_ms": 11448
+  },
+  {
+    "scenario": "S3",
+    "policy": "LEGACY_BEAM",
+    "seed": 505,
+    "first_in_success_ms": 10740,
+    "prior_ms": [],
+    "total_ms": 10740
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO",
+    "seed": 17,
+    "first_in_success_ms": 601,
+    "prior_ms": [],
+    "total_ms": 601
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO",
+    "seed": 42,
+    "first_in_success_ms": 39,
+    "prior_ms": [],
+    "total_ms": 39
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO",
+    "seed": 73,
+    "first_in_success_ms": 37,
+    "prior_ms": [],
+    "total_ms": 37
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO",
+    "seed": 101,
+    "first_in_success_ms": 35,
+    "prior_ms": [],
+    "total_ms": 35
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO",
+    "seed": 202,
+    "first_in_success_ms": 172,
+    "prior_ms": [
+      304,
+      77,
+      66,
+      74,
+      62
+    ],
+    "total_ms": 755
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO",
+    "seed": 303,
+    "first_in_success_ms": 106,
+    "prior_ms": [],
+    "total_ms": 106
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO",
+    "seed": 404,
+    "first_in_success_ms": 45,
+    "prior_ms": [],
+    "total_ms": 45
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO",
+    "seed": 505,
+    "first_in_success_ms": 43,
+    "prior_ms": [],
+    "total_ms": 43
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO_PGB++",
+    "seed": 17,
+    "first_in_success_ms": 1046,
+    "prior_ms": [],
+    "total_ms": 1046
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO_PGB++",
+    "seed": 42,
+    "first_in_success_ms": 30,
+    "prior_ms": [],
+    "total_ms": 30
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO_PGB++",
+    "seed": 73,
+    "first_in_success_ms": 142,
+    "prior_ms": [],
+    "total_ms": 142
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO_PGB++",
+    "seed": 101,
+    "first_in_success_ms": 75,
+    "prior_ms": [],
+    "total_ms": 75
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO_PGB++",
+    "seed": 202,
+    "first_in_success_ms": 48,
+    "prior_ms": [],
+    "total_ms": 48
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO_PGB++",
+    "seed": 303,
+    "first_in_success_ms": 151,
+    "prior_ms": [],
+    "total_ms": 151
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO_PGB++",
+    "seed": 404,
+    "first_in_success_ms": 2101,
+    "prior_ms": [],
+    "total_ms": 2101
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO_PGB++",
+    "seed": 505,
+    "first_in_success_ms": 54,
+    "prior_ms": [],
+    "total_ms": 54
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO++",
+    "seed": 17,
+    "first_in_success_ms": 208,
+    "prior_ms": [],
+    "total_ms": 208
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO++",
+    "seed": 42,
+    "first_in_success_ms": 34,
+    "prior_ms": [],
+    "total_ms": 34
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO++",
+    "seed": 73,
+    "first_in_success_ms": 34,
+    "prior_ms": [],
+    "total_ms": 34
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO++",
+    "seed": 101,
+    "first_in_success_ms": 399,
+    "prior_ms": [],
+    "total_ms": 399
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO++",
+    "seed": 202,
+    "first_in_success_ms": 36,
+    "prior_ms": [],
+    "total_ms": 36
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO++",
+    "seed": 303,
+    "first_in_success_ms": 339,
+    "prior_ms": [],
+    "total_ms": 339
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO++",
+    "seed": 404,
+    "first_in_success_ms": 112,
+    "prior_ms": [
+      75,
+      47
+    ],
+    "total_ms": 234
+  },
+  {
+    "scenario": "S3",
+    "policy": "CSCO++",
+    "seed": 505,
+    "first_in_success_ms": 605,
+    "prior_ms": [],
+    "total_ms": 605
+  }
+]
