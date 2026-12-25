@@ -1,0 +1,1784 @@
+[
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 101,
+    "closed_days": 165.51241135769675,
+    "open_days": 23.65571759259259,
+    "open_count": 2,
+    "total_days": 189.16812895028934
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 154.51698285875,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 154.51698285875
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 161.31259998541665,
+    "open_days": 23.572662037037038,
+    "open_count": 2,
+    "total_days": 184.8852620224537
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 160.4831254471528,
+    "open_days": 23.402594898310184,
+    "open_count": 2,
+    "total_days": 183.88572034546297
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 170.4088263763426,
+    "open_days": 24.92931712962963,
+    "open_count": 2,
+    "total_days": 195.33814350597223
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 202,
+    "closed_days": 166.9517013888889,
+    "open_days": 23.960520833333334,
+    "open_count": 2,
+    "total_days": 190.91222222222223
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 157.3151732660301,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 157.3151732660301
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 165.9079967726736,
+    "open_days": 24.397777510462962,
+    "open_count": 2,
+    "total_days": 190.30577428313657
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 160.4831254471528,
+    "open_days": 23.402594898310184,
+    "open_count": 2,
+    "total_days": 183.88572034546297
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 168.3444989572222,
+    "open_days": 24.47270419226852,
+    "open_count": 2,
+    "total_days": 192.81720314949075
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 165.51241135769675,
+    "open_days": 23.65571759259259,
+    "open_count": 2,
+    "total_days": 189.16812895028934
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 154.51698285875,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 154.51698285875
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 165.9079967726736,
+    "open_days": 24.397777510462962,
+    "open_count": 2,
+    "total_days": 190.30577428313657
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 160.4831254471528,
+    "open_days": 23.402594898310184,
+    "open_count": 2,
+    "total_days": 183.88572034546297
+  },
+  {
+    "topology": "K3_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 170.91371503425927,
+    "open_days": 25.36861111111111,
+    "open_count": 2,
+    "total_days": 196.28232614537038
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO",
+    "seed": 101,
+    "closed_days": 156.66224754969906,
+    "open_days": 21.85667471435185,
+    "open_count": 2,
+    "total_days": 178.51892226405093
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 144.33337017092592,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 144.33337017092592
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 150.09358081880788,
+    "open_days": 21.075960648148147,
+    "open_count": 2,
+    "total_days": 171.16954146695602
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 151.9983962759838,
+    "open_days": 21.55644675925926,
+    "open_count": 2,
+    "total_days": 173.55484303524307
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 149.86436504527776,
+    "open_days": 21.268609240787036,
+    "open_count": 2,
+    "total_days": 171.1329742860648
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO",
+    "seed": 202,
+    "closed_days": 148.65022519649307,
+    "open_days": 20.797291666666666,
+    "open_count": 2,
+    "total_days": 169.44751686315973
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 142.0785187286574,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 142.0785187286574
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 149.3490513640278,
+    "open_days": 21.307289077199073,
+    "open_count": 2,
+    "total_days": 170.65634044122686
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 149.3490513640278,
+    "open_days": 21.307289077199073,
+    "open_count": 2,
+    "total_days": 170.65634044122686
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 150.27725812648148,
+    "open_days": 21.88313504027778,
+    "open_count": 2,
+    "total_days": 172.16039316675926
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 150.7313097429861,
+    "open_days": 21.861342592592592,
+    "open_count": 2,
+    "total_days": 172.5926523355787
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 142.0785187286574,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 142.0785187286574
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 150.09358081880788,
+    "open_days": 21.075960648148147,
+    "open_count": 2,
+    "total_days": 171.16954146695602
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 149.3490513640278,
+    "open_days": 21.307289077199073,
+    "open_count": 2,
+    "total_days": 170.65634044122686
+  },
+  {
+    "topology": "K4_Y2_tan05_med",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 150.27725812648148,
+    "open_days": 21.88313504027778,
+    "open_count": 2,
+    "total_days": 172.16039316675926
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 140.94386846427082,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 140.94386846427082
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 149.9083286513426,
+    "open_days": 22.25994212962963,
+    "open_count": 2,
+    "total_days": 172.16827078097222
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 149.9083286513426,
+    "open_days": 22.25994212962963,
+    "open_count": 2,
+    "total_days": 172.16827078097222
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 159.41662138503472,
+    "open_days": 23.063483796296296,
+    "open_count": 2,
+    "total_days": 182.48010518133103
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 140.94386846427082,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 140.94386846427082
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 146.27243744763888,
+    "open_days": 20.328553240740742,
+    "open_count": 2,
+    "total_days": 166.60099068837962
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 149.9083286513426,
+    "open_days": 22.25994212962963,
+    "open_count": 2,
+    "total_days": 172.16827078097222
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 159.41662138503472,
+    "open_days": 23.063483796296296,
+    "open_count": 2,
+    "total_days": 182.48010518133103
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 150.9931555538773,
+    "open_days": 22.248993055555555,
+    "open_count": 2,
+    "total_days": 173.24214860943286
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 144.00268163880787,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 144.00268163880787
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 149.9083286513426,
+    "open_days": 22.25994212962963,
+    "open_count": 2,
+    "total_days": 172.16827078097222
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 146.27243744763888,
+    "open_days": 20.328553240740742,
+    "open_count": 2,
+    "total_days": 166.60099068837962
+  },
+  {
+    "topology": "K4_Y2_tan15_loose",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 159.41662138503472,
+    "open_days": 23.063483796296296,
+    "open_count": 2,
+    "total_days": 182.48010518133103
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 101,
+    "closed_days": 165.15266239039352,
+    "open_days": 22.33310185185185,
+    "open_count": 2,
+    "total_days": 187.48576424224538
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 146.02947873267362,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 146.02947873267362
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 162.4650812727199,
+    "open_days": 21.999926876805556,
+    "open_count": 2,
+    "total_days": 184.46500814952546
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 165.59735940277778,
+    "open_days": 22.385378265694445,
+    "open_count": 2,
+    "total_days": 187.98273766847223
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 167.15765520256946,
+    "open_days": 22.764094319108796,
+    "open_count": 2,
+    "total_days": 189.92174952167824
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 202,
+    "closed_days": 165.15266239039352,
+    "open_days": 22.33310185185185,
+    "open_count": 2,
+    "total_days": 187.48576424224538
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 146.02947873267362,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 146.02947873267362
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 165.59735940277778,
+    "open_days": 22.385378265694445,
+    "open_count": 2,
+    "total_days": 187.98273766847223
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 156.65033631337963,
+    "open_days": 21.446428488958333,
+    "open_count": 2,
+    "total_days": 178.09676480233796
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 168.56521490858796,
+    "open_days": 22.933470416296295,
+    "open_count": 2,
+    "total_days": 191.49868532488426
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 161.2809259762963,
+    "open_days": 21.98269675925926,
+    "open_count": 2,
+    "total_days": 183.26362273555554
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 146.02947873267362,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 146.02947873267362
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 156.65033631337963,
+    "open_days": 21.446428488958333,
+    "open_count": 2,
+    "total_days": 178.09676480233796
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 156.65033631337963,
+    "open_days": 21.446428488958333,
+    "open_count": 2,
+    "total_days": 178.09676480233796
+  },
+  {
+    "topology": "K4_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 165.387909439294,
+    "open_days": 22.723599537037035,
+    "open_count": 2,
+    "total_days": 188.111508976331
+  },
+  {
+    "topology": "K4_Y2_tan15_tight",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 149.01242504376157,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 149.01242504376157
+  },
+  {
+    "topology": "K4_Y2_tan15_tight",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 155.00785316902778,
+    "open_days": 16.6995106253125,
+    "open_count": 2,
+    "total_days": 171.70736379434027
+  },
+  {
+    "topology": "K4_Y2_tan15_tight",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 160.96003610244213,
+    "open_days": 10.273206018518518,
+    "open_count": 1,
+    "total_days": 171.23324212096065
+  },
+  {
+    "topology": "K4_Y2_tan15_tight",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 145.34780140989582,
+    "open_days": 19.299502314814816,
+    "open_count": 2,
+    "total_days": 164.64730372471064
+  },
+  {
+    "topology": "K4_Y2_tan15_tight",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 160.96003610244213,
+    "open_days": 10.273206018518518,
+    "open_count": 1,
+    "total_days": 171.23324212096065
+  },
+  {
+    "topology": "K4_Y2_tan15_tight",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 161.58826311152777,
+    "open_days": 14.267112472407407,
+    "open_count": 2,
+    "total_days": 175.8553755839352
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO",
+    "seed": 101,
+    "closed_days": 160.5938040166898,
+    "open_days": 23.17855324074074,
+    "open_count": 2,
+    "total_days": 183.77235725743054
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 145.22657699936343,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 145.22657699936343
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 147.6098032979861,
+    "open_days": 21.787685185185186,
+    "open_count": 2,
+    "total_days": 169.3974884831713
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 144.55771028414352,
+    "open_days": 20.95252309972222,
+    "open_count": 2,
+    "total_days": 165.51023338386574
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 158.453789370706,
+    "open_days": 24.104497257627315,
+    "open_count": 2,
+    "total_days": 182.55828662833332
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO",
+    "seed": 202,
+    "closed_days": 160.5938040166898,
+    "open_days": 23.17855324074074,
+    "open_count": 2,
+    "total_days": 183.77235725743054
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 143.96939451671295,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 143.96939451671295
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 148.21617953671296,
+    "open_days": 21.543865740740742,
+    "open_count": 2,
+    "total_days": 169.7600452774537
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 150.24276822560185,
+    "open_days": 22.25267361111111,
+    "open_count": 2,
+    "total_days": 172.49544183671296
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 176.4852687630903,
+    "open_days": 24.93318424608796,
+    "open_count": 2,
+    "total_days": 201.41845300917825
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 152.1582440472685,
+    "open_days": 22.00337962962963,
+    "open_count": 2,
+    "total_days": 174.16162367689816
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 144.63501652574075,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 144.63501652574075
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 144.37754834395832,
+    "open_days": 20.95630787037037,
+    "open_count": 2,
+    "total_days": 165.3338562143287
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 145.33556263324073,
+    "open_days": 21.61596064814815,
+    "open_count": 2,
+    "total_days": 166.9515232813889
+  },
+  {
+    "topology": "K4_Y2_tan25_med",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 158.06609766863426,
+    "open_days": 24.026493055555555,
+    "open_count": 2,
+    "total_days": 182.09259072418982
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "CSCO",
+    "seed": 101,
+    "closed_days": 137.96522734555555,
+    "open_days": 20.97454861111111,
+    "open_count": 2,
+    "total_days": 158.93977595666667
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 135.5592633404514,
+    "open_days": 20.788310185185185,
+    "open_count": 2,
+    "total_days": 156.34757352563656
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 135.17763151041666,
+    "open_days": 20.746875,
+    "open_count": 2,
+    "total_days": 155.92450651041668
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 136.0257249320023,
+    "open_days": 21.177025462962963,
+    "open_count": 2,
+    "total_days": 157.20275039496528
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 146.9047026226852,
+    "open_days": 22.578958333333333,
+    "open_count": 2,
+    "total_days": 169.48366095601853
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 149.75956152787037,
+    "open_days": 21.905520833333334,
+    "open_count": 2,
+    "total_days": 171.6650823612037
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 137.96522734555555,
+    "open_days": 20.97454861111111,
+    "open_count": 2,
+    "total_days": 158.93977595666667
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 135.5570110787037,
+    "open_days": 20.19414351851852,
+    "open_count": 2,
+    "total_days": 155.7511545972222
+  },
+  {
+    "topology": "K4_Y3_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 135.17763151041666,
+    "open_days": 20.746875,
+    "open_count": 2,
+    "total_days": 155.92450651041668
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 101,
+    "closed_days": 147.4445273592014,
+    "open_days": 20.40272041349537,
+    "open_count": 2,
+    "total_days": 167.84724777269676
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 141.25108000446758,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 141.25108000446758
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 151.636718954375,
+    "open_days": 21.223900462962963,
+    "open_count": 2,
+    "total_days": 172.86061941733797
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 140.768110838125,
+    "open_days": 20.007569444444446,
+    "open_count": 2,
+    "total_days": 160.77568028256945
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 202,
+    "closed_days": 147.4445273592014,
+    "open_days": 20.40272041349537,
+    "open_count": 2,
+    "total_days": 167.84724777269676
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 137.2801462705787,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 137.2801462705787
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 147.69291054577548,
+    "open_days": 20.88920138888889,
+    "open_count": 2,
+    "total_days": 168.58211193466434
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 149.1570641087963,
+    "open_days": 21.229594907407407,
+    "open_count": 2,
+    "total_days": 170.3866590162037
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 180.02528305608797,
+    "open_days": 24.457685185185184,
+    "open_count": 2,
+    "total_days": 204.48296824127314
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 166.95922453703704,
+    "open_days": 25.884872685185186,
+    "open_count": 2,
+    "total_days": 192.84409722222222
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 141.25108000446758,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 141.25108000446758
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 151.636718954375,
+    "open_days": 21.223900462962963,
+    "open_count": 2,
+    "total_days": 172.86061941733797
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 141.0607025454977,
+    "open_days": 20.103229166666665,
+    "open_count": 2,
+    "total_days": 161.16393171216436
+  },
+  {
+    "topology": "K5_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 182.01546813752316,
+    "open_days": 24.82920138888889,
+    "open_count": 2,
+    "total_days": 206.84466952641205
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 145.07391285011573,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 145.07391285011573
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 146.52386331197917,
+    "open_days": 20.679027777777776,
+    "open_count": 2,
+    "total_days": 167.20289108975695
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 150.66544762650463,
+    "open_days": 21.38365502451389,
+    "open_count": 2,
+    "total_days": 172.04910265101853
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 176.94608462552083,
+    "open_days": 24.552881944444444,
+    "open_count": 2,
+    "total_days": 201.4989665699653
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 141.8900552979977,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 141.8900552979977
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 146.2242225716435,
+    "open_days": 20.829583333333332,
+    "open_count": 2,
+    "total_days": 167.05380590497685
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 149.80191315726853,
+    "open_days": 21.292014089861112,
+    "open_count": 2,
+    "total_days": 171.09392724712964
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 175.74211860358795,
+    "open_days": 25.170508115925927,
+    "open_count": 2,
+    "total_days": 200.9126267195139
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 145.14299872295138,
+    "open_days": 20.838545505810185,
+    "open_count": 2,
+    "total_days": 165.98154422876158
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 142.42086952766203,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 142.42086952766203
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 146.52386331197917,
+    "open_days": 20.679027777777776,
+    "open_count": 2,
+    "total_days": 167.20289108975695
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 146.52386331197917,
+    "open_days": 20.679027777777776,
+    "open_count": 2,
+    "total_days": 167.20289108975695
+  },
+  {
+    "topology": "K5_Y3_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 179.29811174399305,
+    "open_days": 25.285655615671295,
+    "open_count": 2,
+    "total_days": 204.58376735966436
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 138.2684867159375,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 138.2684867159375
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 137.03783689560186,
+    "open_days": 18.235578703703705,
+    "open_count": 2,
+    "total_days": 155.27341559930557
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 137.03783689560186,
+    "open_days": 18.235578703703705,
+    "open_count": 2,
+    "total_days": 155.27341559930557
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 163.76301454069446,
+    "open_days": 23.200244840439815,
+    "open_count": 2,
+    "total_days": 186.96325938113426
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 143.84239928744213,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 143.84239928744213
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 137.03783689560186,
+    "open_days": 18.235578703703705,
+    "open_count": 2,
+    "total_days": 155.27341559930557
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 137.03783689560186,
+    "open_days": 18.235578703703705,
+    "open_count": 2,
+    "total_days": 155.27341559930557
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 136.3697747398264,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 136.3697747398264
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 137.03783689560186,
+    "open_days": 18.235578703703705,
+    "open_count": 2,
+    "total_days": 155.27341559930557
+  },
+  {
+    "topology": "K5_Y3_tan25_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 137.03783689560186,
+    "open_days": 18.235578703703705,
+    "open_count": 2,
+    "total_days": 155.27341559930557
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 148.84950710945603,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 148.84950710945603
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 161.5057271938426,
+    "open_days": 22.11659722222222,
+    "open_count": 2,
+    "total_days": 183.62232441606483
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 161.5057271938426,
+    "open_days": 22.11659722222222,
+    "open_count": 2,
+    "total_days": 183.62232441606483
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 162.86068781894676,
+    "open_days": 22.808194444444446,
+    "open_count": 2,
+    "total_days": 185.6688822633912
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 202,
+    "closed_days": 160.78034400063657,
+    "open_days": 22.240497685185186,
+    "open_count": 2,
+    "total_days": 183.02084168582175
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 151.5943404025,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 151.5943404025
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 159.82933810378472,
+    "open_days": 21.601620079583334,
+    "open_count": 2,
+    "total_days": 181.43095818336806
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 153.04256944444444,
+    "open_days": 21.50053240740741,
+    "open_count": 2,
+    "total_days": 174.54310185185184
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 162.86068781894676,
+    "open_days": 22.808194444444446,
+    "open_count": 2,
+    "total_days": 185.6688822633912
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 151.2642545680324,
+    "open_days": 19.608761574074073,
+    "open_count": 2,
+    "total_days": 170.87301614210648
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 152.76041041135417,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 152.76041041135417
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 153.04256944444444,
+    "open_days": 21.50053240740741,
+    "open_count": 2,
+    "total_days": 174.54310185185184
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 153.04256944444444,
+    "open_days": 21.50053240740741,
+    "open_count": 2,
+    "total_days": 174.54310185185184
+  },
+  {
+    "topology": "K6_Y2_tan15_med",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 162.86068781894676,
+    "open_days": 22.808194444444446,
+    "open_count": 2,
+    "total_days": 185.6688822633912
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 137.7130464497222,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 137.7130464497222
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 142.01297326493057,
+    "open_days": 20.715138888888887,
+    "open_count": 2,
+    "total_days": 162.72811215381944
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 142.01297326493057,
+    "open_days": 20.715138888888887,
+    "open_count": 2,
+    "total_days": 162.72811215381944
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 145.7318345879398,
+    "open_days": 21.031064814814815,
+    "open_count": 2,
+    "total_days": 166.76289940275464
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO",
+    "seed": 202,
+    "closed_days": 146.74336655319445,
+    "open_days": 21.27146411724537,
+    "open_count": 2,
+    "total_days": 168.0148306704398
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 150.5473530885301,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 150.5473530885301
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 138.811394634375,
+    "open_days": 19.701772577013887,
+    "open_count": 2,
+    "total_days": 158.5131672113889
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 142.30974360391204,
+    "open_days": 20.833831467708332,
+    "open_count": 2,
+    "total_days": 163.14357507162038
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO",
+    "seed": 42,
+    "closed_days": 143.08722608686344,
+    "open_days": 20.012162456516204,
+    "open_count": 2,
+    "total_days": 163.09938854337963
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 143.16637810510417,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 143.16637810510417
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 151.97838734496528,
+    "open_days": 21.284629180416665,
+    "open_count": 2,
+    "total_days": 173.26301652538194
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 150.73862536256945,
+    "open_days": 21.241191680416666,
+    "open_count": 2,
+    "total_days": 171.9798170429861
+  },
+  {
+    "topology": "K6_Y3_tan15_multigate",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 149.52186893408566,
+    "open_days": 22.093368055555555,
+    "open_count": 2,
+    "total_days": 171.6152369896412
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 140.99687645564813,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 140.99687645564813
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 150.43822425021992,
+    "open_days": 21.00184468601852,
+    "open_count": 2,
+    "total_days": 171.44006893623842
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 154.7562980516088,
+    "open_days": 21.68236111111111,
+    "open_count": 2,
+    "total_days": 176.43865916271992
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "LEGACY_FULL",
+    "seed": 101,
+    "closed_days": 164.12100831717592,
+    "open_days": 22.754143518518518,
+    "open_count": 2,
+    "total_days": 186.87515183569445
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 147.42405688604165,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 147.42405688604165
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 147.50752127158566,
+    "open_days": 20.665844907407408,
+    "open_count": 2,
+    "total_days": 168.17336617899306
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 150.43822425021992,
+    "open_days": 21.00184468601852,
+    "open_count": 2,
+    "total_days": 171.44006893623842
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "LEGACY_FULL",
+    "seed": 202,
+    "closed_days": 155.43954612298612,
+    "open_days": 21.595601851851853,
+    "open_count": 2,
+    "total_days": 177.03514797483797
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 140.99687645564813,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 140.99687645564813
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 150.43822425021992,
+    "open_days": 21.00184468601852,
+    "open_count": 2,
+    "total_days": 171.44006893623842
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 150.43822425021992,
+    "open_days": 21.00184468601852,
+    "open_count": 2,
+    "total_days": 171.44006893623842
+  },
+  {
+    "topology": "K6_Y3_tan15_zoned",
+    "arm": "LEGACY_FULL",
+    "seed": 42,
+    "closed_days": 155.43954612298612,
+    "open_days": 21.595601851851853,
+    "open_count": 2,
+    "total_days": 177.03514797483797
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO+-Cascade",
+    "seed": 101,
+    "closed_days": 153.07423224055555,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 153.07423224055555
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 150.44873862618056,
+    "open_days": 15.389928629548612,
+    "open_count": 2,
+    "total_days": 165.83866725572918
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 163.4999441533565,
+    "open_days": 21.204432870370372,
+    "open_count": 2,
+    "total_days": 184.70437702372686
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO",
+    "seed": 202,
+    "closed_days": 156.76743675412038,
+    "open_days": 20.377407407407407,
+    "open_count": 2,
+    "total_days": 177.14484416152777
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO+-Cascade",
+    "seed": 202,
+    "closed_days": 148.8022495927662,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 148.8022495927662
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 150.44873862618056,
+    "open_days": 15.389928629548612,
+    "open_count": 2,
+    "total_days": 165.83866725572918
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 163.4999441533565,
+    "open_days": 21.204432870370372,
+    "open_count": 2,
+    "total_days": 184.70437702372686
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO+-Cascade",
+    "seed": 42,
+    "closed_days": 148.8022495927662,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 148.8022495927662
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 152.02338260060185,
+    "open_days": 16.266361537962965,
+    "open_count": 2,
+    "total_days": 168.28974413856483
+  },
+  {
+    "topology": "K6_Y3_tan25_tight",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 156.42627475175925,
+    "open_days": 20.690810185185185,
+    "open_count": 2,
+    "total_days": 177.11708493694445
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt0",
+    "seed": 101,
+    "closed_days": 292.63155915894674,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 292.63155915894674
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt30",
+    "seed": 101,
+    "closed_days": 314.05538297162036,
+    "open_days": 14.356714036481481,
+    "open_count": 2,
+    "total_days": 328.41209700810185
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt40",
+    "seed": 101,
+    "closed_days": 361.5072054967477,
+    "open_days": 15.38806479675926,
+    "open_count": 2,
+    "total_days": 376.89527029350694
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 101,
+    "closed_days": 494.68419978853007,
+    "open_days": 16.944437972523147,
+    "open_count": 2,
+    "total_days": 511.62863776105326
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt60",
+    "seed": 101,
+    "closed_days": 484.3903478326389,
+    "open_days": 16.59502882451389,
+    "open_count": 2,
+    "total_days": 500.98537665715276
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt70",
+    "seed": 101,
+    "closed_days": 484.3903478326389,
+    "open_days": 16.59502882451389,
+    "open_count": 2,
+    "total_days": 500.98537665715276
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt100",
+    "seed": 101,
+    "closed_days": 557.1216251553009,
+    "open_days": 16.93196249150463,
+    "open_count": 2,
+    "total_days": 574.0535876468056
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO-Cascade",
+    "seed": 101,
+    "closed_days": 564.4166627155671,
+    "open_days": 17.6274512975,
+    "open_count": 2,
+    "total_days": 582.0441140130671
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt0",
+    "seed": 202,
+    "closed_days": 288.7779724689815,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 288.7779724689815
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt30",
+    "seed": 202,
+    "closed_days": 339.27294535685184,
+    "open_days": 14.442150501273149,
+    "open_count": 2,
+    "total_days": 353.715095858125
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt40",
+    "seed": 202,
+    "closed_days": 410.2288632448843,
+    "open_days": 16.680854170625,
+    "open_count": 2,
+    "total_days": 426.90971741550925
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 202,
+    "closed_days": 476.3591662280324,
+    "open_days": 18.39384734060185,
+    "open_count": 2,
+    "total_days": 494.7530135686343
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt60",
+    "seed": 202,
+    "closed_days": 519.480045521794,
+    "open_days": 14.397168723425926,
+    "open_count": 2,
+    "total_days": 533.8772142452199
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt70",
+    "seed": 202,
+    "closed_days": 547.8229128401736,
+    "open_days": 16.774958067222222,
+    "open_count": 2,
+    "total_days": 564.5978709073959
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt100",
+    "seed": 202,
+    "closed_days": 523.504601482662,
+    "open_days": 16.31616961648148,
+    "open_count": 2,
+    "total_days": 539.8207710991435
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO-Cascade",
+    "seed": 202,
+    "closed_days": 483.83203451880786,
+    "open_days": 17.166930655648148,
+    "open_count": 2,
+    "total_days": 500.99896517445603
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt0",
+    "seed": 42,
+    "closed_days": 288.71286662905095,
+    "open_days": 0.0,
+    "open_count": 0,
+    "total_days": 288.71286662905095
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt30",
+    "seed": 42,
+    "closed_days": 355.5681440215741,
+    "open_days": 14.46911916675926,
+    "open_count": 2,
+    "total_days": 370.0372631883333
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt40",
+    "seed": 42,
+    "closed_days": 386.42572650975694,
+    "open_days": 16.428594579351852,
+    "open_count": 2,
+    "total_days": 402.8543210891088
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt50",
+    "seed": 42,
+    "closed_days": 452.5838518708449,
+    "open_days": 15.299812297557871,
+    "open_count": 2,
+    "total_days": 467.8836641684028
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt60",
+    "seed": 42,
+    "closed_days": 524.1019928739468,
+    "open_days": 17.59237494275463,
+    "open_count": 2,
+    "total_days": 541.6943678167014
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt70",
+    "seed": 42,
+    "closed_days": 510.2990183746991,
+    "open_days": 18.628139717615742,
+    "open_count": 2,
+    "total_days": 528.9271580923148
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO+-Cascade-Adapt100",
+    "seed": 42,
+    "closed_days": 496.38206974309026,
+    "open_days": 16.374678228055554,
+    "open_count": 2,
+    "total_days": 512.7567479711458
+  },
+  {
+    "topology": "K4_Y2_2batch60",
+    "arm": "CSCO-Cascade",
+    "seed": 42,
+    "closed_days": 559.678065616007,
+    "open_days": 16.712281774652777,
+    "open_count": 2,
+    "total_days": 576.3903473906597
+  }
+]

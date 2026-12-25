@@ -1,0 +1,12 @@
+{
+  "num_cranes": 5,
+  "num_carry_cranes": 4,
+  "num_yards": 3,
+  "tandem_ratio": 0.15,
+  "yard_density": "medium",
+  "usable_area_m2": 39519.6,
+  "site_len_x": 1120.0,
+  "batch1_ships": 3,
+  "batch1_gbs": 30,
+  "seed": 202
+}

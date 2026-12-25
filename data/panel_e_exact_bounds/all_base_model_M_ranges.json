@@ -1,0 +1,315 @@
+{
+  "base_model_ranges": {
+    "occupancy_spatial.m": {
+      "unit": "m",
+      "rows": 6071,
+      "minimum": 15.253,
+      "maximum": 978.147
+    },
+    "calendar.s": {
+      "unit": "s",
+      "rows": 1144,
+      "minimum": 851982.0,
+      "maximum": 12857118.469363
+    },
+    "crane_sequence_and_empty_travel.s": {
+      "unit": "s",
+      "rows": 27698,
+      "minimum": 0.0,
+      "maximum": 13878957.6795
+    },
+    "initial_waypoint.s": {
+      "unit": "s",
+      "rows": 3770,
+      "minimum": 0.0,
+      "maximum": 3415.746
+    },
+    "rail_hold_or_loaded.m": {
+      "unit": "m",
+      "rows": 3716,
+      "minimum": 0.0,
+      "maximum": 836.55884
+    },
+    "rail_hold_or_loaded.s": {
+      "unit": "s",
+      "rows": 18580,
+      "minimum": 764179.7225,
+      "maximum": 13882121.732385
+    },
+    "rail_loaded.m": {
+      "unit": "m",
+      "rows": 3716,
+      "minimum": 0.0,
+      "maximum": 941.4520000000001
+    },
+    "rail_loaded.s": {
+      "unit": "s",
+      "rows": 26012,
+      "minimum": 761697.7101,
+      "maximum": 13878309.08592
+    },
+    "occupancy_temporal.s": {
+      "unit": "s",
+      "rows": 116,
+      "minimum": 2352345.0,
+      "maximum": 12591736.0
+    }
+  },
+  "possible_phase_template_ranges": {
+    "candidate_phase_cut.s": {
+      "unit": "s",
+      "rows": 33444,
+      "minimum": 761145.0,
+      "maximum": 13879971.0
+    }
+  },
+  "cases": [
+    {
+      "pool": "Pool 1",
+      "base_implication_rows": 692,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Pool 2",
+      "base_implication_rows": 1090,
+      "potential_phase_rows": 360
+    },
+    {
+      "pool": "Pool 3",
+      "base_implication_rows": 1578,
+      "potential_phase_rows": 540
+    },
+    {
+      "pool": "Pool 4",
+      "base_implication_rows": 568,
+      "potential_phase_rows": 126
+    },
+    {
+      "pool": "Pool 5",
+      "base_implication_rows": 795,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Pool 6",
+      "base_implication_rows": 796,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Pool 7",
+      "base_implication_rows": 1118,
+      "potential_phase_rows": 360
+    },
+    {
+      "pool": "Pool 8",
+      "base_implication_rows": 240,
+      "potential_phase_rows": 36
+    },
+    {
+      "pool": "Pool 9",
+      "base_implication_rows": 819,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Pool 10",
+      "base_implication_rows": 681,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Pool 11",
+      "base_implication_rows": 1003,
+      "potential_phase_rows": 360
+    },
+    {
+      "pool": "Pool 12",
+      "base_implication_rows": 536,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Scaling Pool 1",
+      "base_implication_rows": 692,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Scaling Pool 2",
+      "base_implication_rows": 1090,
+      "potential_phase_rows": 360
+    },
+    {
+      "pool": "Scaling Pool 3",
+      "base_implication_rows": 1578,
+      "potential_phase_rows": 540
+    },
+    {
+      "pool": "Scaling Pool 4",
+      "base_implication_rows": 2824,
+      "potential_phase_rows": 1008
+    },
+    {
+      "pool": "Scaling Pool 5",
+      "base_implication_rows": 4430,
+      "potential_phase_rows": 1620
+    },
+    {
+      "pool": "Scaling Pool 6",
+      "base_implication_rows": 6396,
+      "potential_phase_rows": 2376
+    },
+    {
+      "pool": "Scaling Pool 7",
+      "base_implication_rows": 568,
+      "potential_phase_rows": 126
+    },
+    {
+      "pool": "Scaling Pool 8",
+      "base_implication_rows": 986,
+      "potential_phase_rows": 252
+    },
+    {
+      "pool": "Scaling Pool 9",
+      "base_implication_rows": 1795,
+      "potential_phase_rows": 576
+    },
+    {
+      "pool": "Scaling Pool 10",
+      "base_implication_rows": 3640,
+      "potential_phase_rows": 1620
+    },
+    {
+      "pool": "Scaling Pool 11",
+      "base_implication_rows": 5280,
+      "potential_phase_rows": 2376
+    },
+    {
+      "pool": "Scaling Pool 12",
+      "base_implication_rows": 796,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Scaling Pool 13",
+      "base_implication_rows": 1516,
+      "potential_phase_rows": 540
+    },
+    {
+      "pool": "Scaling Pool 14",
+      "base_implication_rows": 2568,
+      "potential_phase_rows": 1008
+    },
+    {
+      "pool": "Scaling Pool 15",
+      "base_implication_rows": 3600,
+      "potential_phase_rows": 1620
+    },
+    {
+      "pool": "Scaling Pool 16",
+      "base_implication_rows": 5232,
+      "potential_phase_rows": 2376
+    },
+    {
+      "pool": "Scaling Pool 17",
+      "base_implication_rows": 819,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Scaling Pool 18",
+      "base_implication_rows": 1605,
+      "potential_phase_rows": 540
+    },
+    {
+      "pool": "Scaling Pool 19",
+      "base_implication_rows": 2735,
+      "potential_phase_rows": 1008
+    },
+    {
+      "pool": "Scaling Pool 20",
+      "base_implication_rows": 4277,
+      "potential_phase_rows": 1620
+    },
+    {
+      "pool": "Scaling Pool 21",
+      "base_implication_rows": 6140,
+      "potential_phase_rows": 2376
+    },
+    {
+      "pool": "Scaling Pool 22",
+      "base_implication_rows": 528,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Scaling Pool 23",
+      "base_implication_rows": 964,
+      "potential_phase_rows": 360
+    },
+    {
+      "pool": "Scaling Pool 24",
+      "base_implication_rows": 1958,
+      "potential_phase_rows": 792
+    },
+    {
+      "pool": "Scaling Pool 25",
+      "base_implication_rows": 438,
+      "potential_phase_rows": 144
+    },
+    {
+      "pool": "Scaling Pool 26",
+      "base_implication_rows": 1046,
+      "potential_phase_rows": 396
+    },
+    {
+      "pool": "Scaling Pool 27",
+      "base_implication_rows": 1958,
+      "potential_phase_rows": 792
+    },
+    {
+      "pool": "Scaling Pool 28",
+      "base_implication_rows": 180,
+      "potential_phase_rows": 0
+    },
+    {
+      "pool": "Scaling Pool 29",
+      "base_implication_rows": 912,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Scaling Pool 30",
+      "base_implication_rows": 1834,
+      "potential_phase_rows": 576
+    },
+    {
+      "pool": "Probe Pool 1",
+      "base_implication_rows": 2824,
+      "potential_phase_rows": 1008
+    },
+    {
+      "pool": "Probe Pool 2",
+      "base_implication_rows": 6396,
+      "potential_phase_rows": 2376
+    },
+    {
+      "pool": "Multi Pool 1",
+      "base_implication_rows": 240,
+      "potential_phase_rows": 36
+    },
+    {
+      "pool": "Multi Pool 2",
+      "base_implication_rows": 646,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Multi Pool 3",
+      "base_implication_rows": 816,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Multi Pool 4",
+      "base_implication_rows": 776,
+      "potential_phase_rows": 216
+    },
+    {
+      "pool": "Multi Pool 5",
+      "base_implication_rows": 824,
+      "potential_phase_rows": 216
+    }
+  ],
+  "scope": "Actual base models for all 49 cases; phase templates enumerate all eligible ordered task/phase pairs, not solver cut frequencies.",
+  "exact_domain_formula_violations": 0
+}

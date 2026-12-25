@@ -1,0 +1,2836 @@
+{
+  "schema": "cyrcs-physical-bounds/1.0",
+  "arithmetic": "integer microseconds and Fraction; LP proposals accepted only with exact primal-dual equality",
+  "required_lifts": 5025,
+  "global_h_min_us": 0,
+  "zero_duration_lifts": 161,
+  "theorem_2_stage_setup_us": 0,
+  "common_placement_scope": "Theorem 1 / L2 only",
+  "dock_barrier_premise": "single floodable basin with sequential configuration milestones; overlaps checked for seven adjacent configurations",
+  "geometry_overlaps": [
+    {
+      "left_stage": 1,
+      "right_stage": 2,
+      "overlapping_pairs": 2
+    },
+    {
+      "left_stage": 2,
+      "right_stage": 3,
+      "overlapping_pairs": 5
+    },
+    {
+      "left_stage": 3,
+      "right_stage": 4,
+      "overlapping_pairs": 4
+    },
+    {
+      "left_stage": 4,
+      "right_stage": 5,
+      "overlapping_pairs": 3
+    },
+    {
+      "left_stage": 5,
+      "right_stage": 6,
+      "overlapping_pairs": 5
+    },
+    {
+      "left_stage": 6,
+      "right_stage": 7,
+      "overlapping_pairs": 4
+    },
+    {
+      "left_stage": 7,
+      "right_stage": 8,
+      "overlapping_pairs": 4
+    }
+  ],
+  "levels": {
+    "L0": {
+      "microseconds": 16511400000000,
+      "exact_days": "9173/48"
+    },
+    "L1": {
+      "microseconds": 18681000000000,
+      "exact_days": "31135/144"
+    },
+    "L2": {
+      "microseconds": 19561816050967,
+      "exact_days": "19561816050967/86400000000"
+    },
+    "L3": {
+      "microseconds": 31773600000000,
+      "exact_days": "1471/4"
+    },
+    "L4": {
+      "microseconds": 32396400000000,
+      "exact_days": "8999/24"
+    },
+    "L5": {
+      "microseconds": 32409767000000,
+      "exact_days": "32409767/86400"
+    },
+    "L6": {
+      "microseconds": 32643153000000,
+      "exact_days": "3627017/9600"
+    }
+  },
+  "stage_vectors": {
+    "L3": [
+      5216400000000,
+      9568800000000,
+      13921200000000,
+      18273600000000,
+      21448800000000,
+      24246000000000,
+      28598400000000,
+      31773600000000
+    ],
+    "L4": [
+      5655600000000,
+      10191600000000,
+      14544000000000,
+      18896400000000,
+      22071600000000,
+      24868800000000,
+      29221200000000,
+      32396400000000
+    ],
+    "L5": [
+      5657124000000,
+      10193505000000,
+      14548124000000,
+      18902987000000,
+      22079080000000,
+      24877973000000,
+      29233656000000,
+      32409767000000
+    ]
+  },
+  "L6_stages": [
+    {
+      "stage": 1,
+      "bound": {
+        "microseconds": 5697904000000,
+        "exact_days": "356119/5400"
+      },
+      "increment": {
+        "microseconds": 5697904000000,
+        "exact_days": "356119/5400"
+      },
+      "completed": true,
+      "nodes_explored": 249,
+      "seconds": 0.005151791992830113,
+      "witness": [
+        {
+          "task_id": "Lift 1",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 3369600000000,
+          "p_us": 21841000000,
+          "q_tail_us": 2265683000000,
+          "opt_crane": 0,
+          "opt_start_us": 3369600000000,
+          "opt_end_us": 3391441000000
+        },
+        {
+          "task_id": "Lift 2",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 3369600000000,
+          "p_us": 21779000000,
+          "q_tail_us": 2265683000000,
+          "opt_crane": 0,
+          "opt_start_us": 3369600000000,
+          "opt_end_us": 3391379000000
+        },
+        {
+          "task_id": "Lift 3",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 3369600000000,
+          "p_us": 21738000000,
+          "q_tail_us": 2265588000000,
+          "opt_crane": 0,
+          "opt_start_us": 3391379000000,
+          "opt_end_us": 3413117000000
+        },
+        {
+          "task_id": "Lift 4",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 3369600000000,
+          "p_us": 21676000000,
+          "q_tail_us": 2265588000000,
+          "opt_crane": 0,
+          "opt_start_us": 3391441000000,
+          "opt_end_us": 3413117000000
+        },
+        {
+          "task_id": "Lift 5",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 3391338000000,
+          "p_us": 18110000000,
+          "q_tail_us": 2247478000000,
+          "opt_crane": -1,
+          "opt_start_us": 3413117000000,
+          "opt_end_us": 3431227000000
+        },
+        {
+          "task_id": "Lift 6",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 3391441000000,
+          "p_us": 18213000000,
+          "q_tail_us": 2247470000000,
+          "opt_crane": -1,
+          "opt_start_us": 3431227000000,
+          "opt_end_us": 3449440000000
+        },
+        {
+          "task_id": "Lift 7",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 5310248000000,
+          "p_us": 1078000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 5332027000000,
+          "opt_end_us": 5333105000000
+        },
+        {
+          "task_id": "Lift 8",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 5310248000000,
+          "p_us": 1002000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 5333105000000,
+          "opt_end_us": 5334107000000
+        },
+        {
+          "task_id": "Lift 9",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 5310454000000,
+          "p_us": 1070000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 5350240000000,
+          "opt_end_us": 5351310000000
+        },
+        {
+          "task_id": "Lift 10",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 5310454000000,
+          "p_us": 994000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 5351310000000,
+          "opt_end_us": 5352304000000
+        }
+      ],
+      "setup_us": 0
+    },
+    {
+      "stage": 2,
+      "bound": {
+        "microseconds": 10345937000000,
+        "exact_days": "10345937/86400"
+      },
+      "increment": {
+        "microseconds": 4648033000000,
+        "exact_days": "4648033/86400"
+      },
+      "completed": true,
+      "nodes_explored": 179,
+      "seconds": 0.004745791986351833,
+      "witness": [
+        {
+          "task_id": "Lift 1",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 7084800000000,
+          "p_us": 21854000000,
+          "q_tail_us": 3195105000000,
+          "opt_crane": -1,
+          "opt_start_us": 7084800000000,
+          "opt_end_us": 7106654000000
+        },
+        {
+          "task_id": "Lift 2",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 7084800000000,
+          "p_us": 21750000000,
+          "q_tail_us": 3194700000000,
+          "opt_crane": -1,
+          "opt_start_us": 7106654000000,
+          "opt_end_us": 7128404000000
+        },
+        {
+          "task_id": "Lift 4",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 7193054000000,
+          "p_us": 21812000000,
+          "q_tail_us": 3086893000000,
+          "opt_crane": -1,
+          "opt_start_us": 7193054000000,
+          "opt_end_us": 7214866000000
+        },
+        {
+          "task_id": "Lift 6",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 7214866000000,
+          "p_us": 21769000000,
+          "q_tail_us": 3065124000000,
+          "opt_crane": -1,
+          "opt_start_us": 7214866000000,
+          "opt_end_us": 7236635000000
+        },
+        {
+          "task_id": "Lift 3",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 7192950000000,
+          "p_us": 21709000000,
+          "q_tail_us": 3086591000000,
+          "opt_crane": -1,
+          "opt_start_us": 7236635000000,
+          "opt_end_us": 7258344000000
+        },
+        {
+          "task_id": "Lift 5",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 7214659000000,
+          "p_us": 21665000000,
+          "q_tail_us": 3064926000000,
+          "opt_crane": -1,
+          "opt_start_us": 7258344000000,
+          "opt_end_us": 7280009000000
+        },
+        {
+          "task_id": "Lift 9",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 8014235000000,
+          "p_us": 21841000000,
+          "q_tail_us": 2265683000000,
+          "opt_crane": 0,
+          "opt_start_us": 8014235000000,
+          "opt_end_us": 8036076000000
+        },
+        {
+          "task_id": "Lift 10",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 8014235000000,
+          "p_us": 21779000000,
+          "q_tail_us": 2265683000000,
+          "opt_crane": 0,
+          "opt_start_us": 8014235000000,
+          "opt_end_us": 8036014000000
+        },
+        {
+          "task_id": "Lift 12",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 8036076000000,
+          "p_us": 18213000000,
+          "q_tail_us": 2247470000000,
+          "opt_crane": -1,
+          "opt_start_us": 8036076000000,
+          "opt_end_us": 8054289000000
+        },
+        {
+          "task_id": "Lift 7",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 8013924000000,
+          "p_us": 21738000000,
+          "q_tail_us": 2265588000000,
+          "opt_crane": 0,
+          "opt_start_us": 8057609000000,
+          "opt_end_us": 8079347000000
+        },
+        {
+          "task_id": "Lift 8",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 8013924000000,
+          "p_us": 21676000000,
+          "q_tail_us": 2265588000000,
+          "opt_crane": 0,
+          "opt_start_us": 8057609000000,
+          "opt_end_us": 8079285000000
+        },
+        {
+          "task_id": "Lift 11",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 8035662000000,
+          "p_us": 18110000000,
+          "q_tail_us": 2247478000000,
+          "opt_crane": -1,
+          "opt_start_us": 8079347000000,
+          "opt_end_us": 8097457000000
+        },
+        {
+          "task_id": "Lift 15",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 9955089000000,
+          "p_us": 1070000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 9955089000000,
+          "opt_end_us": 9956159000000
+        },
+        {
+          "task_id": "Lift 16",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 9955089000000,
+          "p_us": 995000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 9956159000000,
+          "opt_end_us": 9957154000000
+        },
+        {
+          "task_id": "Lift 13",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 9954572000000,
+          "p_us": 1078000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 9998257000000,
+          "opt_end_us": 9999335000000
+        },
+        {
+          "task_id": "Lift 14",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 9954572000000,
+          "p_us": 1002000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 9999335000000,
+          "opt_end_us": 10000337000000
+        }
+      ],
+      "setup_us": 0
+    },
+    {
+      "stage": 3,
+      "bound": {
+        "microseconds": 14701558000000,
+        "exact_days": "7350779/43200"
+      },
+      "increment": {
+        "microseconds": 4355621000000,
+        "exact_days": "4355621/86400"
+      },
+      "completed": true,
+      "nodes_explored": 29,
+      "seconds": 0.0025362919841427356,
+      "witness": [
+        {
+          "task_id": "Lift 1",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 10345937000000,
+          "p_us": 18093000000,
+          "q_tail_us": 4336526000000,
+          "opt_crane": 0,
+          "opt_start_us": 10345937000000,
+          "opt_end_us": 10364030000000
+        },
+        {
+          "task_id": "Lift 2",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 10364030000000,
+          "p_us": 18138000000,
+          "q_tail_us": 4318388000000,
+          "opt_crane": 0,
+          "opt_start_us": 10364030000000,
+          "opt_end_us": 10382168000000
+        },
+        {
+          "task_id": "Lift 3",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 10468568000000,
+          "p_us": 21693000000,
+          "q_tail_us": 4210295000000,
+          "opt_crane": 0,
+          "opt_start_us": 10468568000000,
+          "opt_end_us": 10490261000000
+        },
+        {
+          "task_id": "Lift 4",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 10490261000000,
+          "p_us": 21738000000,
+          "q_tail_us": 4188557000000,
+          "opt_crane": 0,
+          "opt_start_us": 10490261000000,
+          "opt_end_us": 10511999000000
+        },
+        {
+          "task_id": "Lift 5",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 10857599000000,
+          "p_us": 21707000000,
+          "q_tail_us": 3821250000000,
+          "opt_crane": -1,
+          "opt_start_us": 10857599000000,
+          "opt_end_us": 10879306000000
+        },
+        {
+          "task_id": "Lift 6",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 11484106000000,
+          "p_us": 21750000000,
+          "q_tail_us": 3194700000000,
+          "opt_crane": -1,
+          "opt_start_us": 11484106000000,
+          "opt_end_us": 11505856000000
+        },
+        {
+          "task_id": "Lift 7",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 11592256000000,
+          "p_us": 21709000000,
+          "q_tail_us": 3086591000000,
+          "opt_crane": -1,
+          "opt_start_us": 11592256000000,
+          "opt_end_us": 11613965000000
+        },
+        {
+          "task_id": "Lift 8",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 11613965000000,
+          "p_us": 21665000000,
+          "q_tail_us": 3064926000000,
+          "opt_crane": -1,
+          "opt_start_us": 11613965000000,
+          "opt_end_us": 11635630000000
+        },
+        {
+          "task_id": "Lift 9",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 12413230000000,
+          "p_us": 21738000000,
+          "q_tail_us": 2265588000000,
+          "opt_crane": 0,
+          "opt_start_us": 12413230000000,
+          "opt_end_us": 12434968000000
+        },
+        {
+          "task_id": "Lift 10",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 12413230000000,
+          "p_us": 21676000000,
+          "q_tail_us": 2265588000000,
+          "opt_crane": 0,
+          "opt_start_us": 12413230000000,
+          "opt_end_us": 12434906000000
+        },
+        {
+          "task_id": "Lift 11",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 12434968000000,
+          "p_us": 18110000000,
+          "q_tail_us": 2247478000000,
+          "opt_crane": -1,
+          "opt_start_us": 12434968000000,
+          "opt_end_us": 12453078000000
+        },
+        {
+          "task_id": "Lift 12",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 14353878000000,
+          "p_us": 1078000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 14353878000000,
+          "opt_end_us": 14354956000000
+        },
+        {
+          "task_id": "Lift 13",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 14353878000000,
+          "p_us": 1002000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 14354956000000,
+          "opt_end_us": 14355958000000
+        }
+      ],
+      "setup_us": 0
+    },
+    {
+      "stage": 4,
+      "bound": {
+        "microseconds": 19099377000000,
+        "exact_days": "2122153/9600"
+      },
+      "increment": {
+        "microseconds": 4397819000000,
+        "exact_days": "4397819/86400"
+      },
+      "completed": true,
+      "nodes_explored": 710,
+      "seconds": 0.03176700000767596,
+      "witness": [
+        {
+          "task_id": "Lift 1",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 14701558000000,
+          "p_us": 18196000000,
+          "q_tail_us": 4336667000000,
+          "opt_crane": 0,
+          "opt_start_us": 14701558000000,
+          "opt_end_us": 14719754000000
+        },
+        {
+          "task_id": "Lift 2",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 14701558000000,
+          "p_us": 18089000000,
+          "q_tail_us": 4336490000000,
+          "opt_crane": 0,
+          "opt_start_us": 14701558000000,
+          "opt_end_us": 14719647000000
+        },
+        {
+          "task_id": "Lift 3",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 14719647000000,
+          "p_us": 18134000000,
+          "q_tail_us": 4318356000000,
+          "opt_crane": 0,
+          "opt_start_us": 14719647000000,
+          "opt_end_us": 14737781000000
+        },
+        {
+          "task_id": "Lift 4",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 14719754000000,
+          "p_us": 18241000000,
+          "q_tail_us": 4318426000000,
+          "opt_crane": 0,
+          "opt_start_us": 14719754000000,
+          "opt_end_us": 14737995000000
+        },
+        {
+          "task_id": "Lift 5",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 14824181000000,
+          "p_us": 21689000000,
+          "q_tail_us": 4210267000000,
+          "opt_crane": 0,
+          "opt_start_us": 14824181000000,
+          "opt_end_us": 14845870000000
+        },
+        {
+          "task_id": "Lift 6",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 14824395000000,
+          "p_us": 21796000000,
+          "q_tail_us": 4210230000000,
+          "opt_crane": 0,
+          "opt_start_us": 14824395000000,
+          "opt_end_us": 14846191000000
+        },
+        {
+          "task_id": "Lift 7",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 14845870000000,
+          "p_us": 21734000000,
+          "q_tail_us": 4188533000000,
+          "opt_crane": 0,
+          "opt_start_us": 14845870000000,
+          "opt_end_us": 14867604000000
+        },
+        {
+          "task_id": "Lift 8",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 14846191000000,
+          "p_us": 21841000000,
+          "q_tail_us": 4188389000000,
+          "opt_crane": 0,
+          "opt_start_us": 14846191000000,
+          "opt_end_us": 14868032000000
+        },
+        {
+          "task_id": "Lift 9",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 15213204000000,
+          "p_us": 21703000000,
+          "q_tail_us": 3821230000000,
+          "opt_crane": -1,
+          "opt_start_us": 15213204000000,
+          "opt_end_us": 15234907000000
+        },
+        {
+          "task_id": "Lift 10",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 15213632000000,
+          "p_us": 21811000000,
+          "q_tail_us": 3820978000000,
+          "opt_crane": -1,
+          "opt_start_us": 15234907000000,
+          "opt_end_us": 15256718000000
+        },
+        {
+          "task_id": "Lift 11",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 15839707000000,
+          "p_us": 21746000000,
+          "q_tail_us": 3194684000000,
+          "opt_crane": -1,
+          "opt_start_us": 15839707000000,
+          "opt_end_us": 15861453000000
+        },
+        {
+          "task_id": "Lift 12",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 15840243000000,
+          "p_us": 21854000000,
+          "q_tail_us": 3194324000000,
+          "opt_crane": -1,
+          "opt_start_us": 15861518000000,
+          "opt_end_us": 15883372000000
+        },
+        {
+          "task_id": "Lift 13",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 15947853000000,
+          "p_us": 21705000000,
+          "q_tail_us": 3086579000000,
+          "opt_crane": -1,
+          "opt_start_us": 15947853000000,
+          "opt_end_us": 15969558000000
+        },
+        {
+          "task_id": "Lift 15",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 15969558000000,
+          "p_us": 21661000000,
+          "q_tail_us": 3064918000000,
+          "opt_crane": -1,
+          "opt_start_us": 15969558000000,
+          "opt_end_us": 15991219000000
+        },
+        {
+          "task_id": "Lift 14",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 15948497000000,
+          "p_us": 21812000000,
+          "q_tail_us": 3086112000000,
+          "opt_crane": -1,
+          "opt_start_us": 15991219000000,
+          "opt_end_us": 16013031000000
+        },
+        {
+          "task_id": "Lift 16",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 15970309000000,
+          "p_us": 21769000000,
+          "q_tail_us": 3064343000000,
+          "opt_crane": -1,
+          "opt_start_us": 16013031000000,
+          "opt_end_us": 16034800000000
+        },
+        {
+          "task_id": "Lift 17",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 16768819000000,
+          "p_us": 21734000000,
+          "q_tail_us": 2265584000000,
+          "opt_crane": 0,
+          "opt_start_us": 16768819000000,
+          "opt_end_us": 16790553000000
+        },
+        {
+          "task_id": "Lift 18",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 16768819000000,
+          "p_us": 21672000000,
+          "q_tail_us": 2265584000000,
+          "opt_crane": 0,
+          "opt_start_us": 16768819000000,
+          "opt_end_us": 16790491000000
+        },
+        {
+          "task_id": "Lift 21",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 16790553000000,
+          "p_us": 18106000000,
+          "q_tail_us": 2247478000000,
+          "opt_crane": -1,
+          "opt_start_us": 16790553000000,
+          "opt_end_us": 16808659000000
+        },
+        {
+          "task_id": "Lift 19",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 16769678000000,
+          "p_us": 21841000000,
+          "q_tail_us": 2264902000000,
+          "opt_crane": 0,
+          "opt_start_us": 16812400000000,
+          "opt_end_us": 16834241000000
+        },
+        {
+          "task_id": "Lift 20",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 16769678000000,
+          "p_us": 21779000000,
+          "q_tail_us": 2264902000000,
+          "opt_crane": 0,
+          "opt_start_us": 16812400000000,
+          "opt_end_us": 16834179000000
+        },
+        {
+          "task_id": "Lift 22",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 16791519000000,
+          "p_us": 18214000000,
+          "q_tail_us": 2246688000000,
+          "opt_crane": -1,
+          "opt_start_us": 16834241000000,
+          "opt_end_us": 16852455000000
+        },
+        {
+          "task_id": "Lift 23",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 18709459000000,
+          "p_us": 1078000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 18709459000000,
+          "opt_end_us": 18710537000000
+        },
+        {
+          "task_id": "Lift 24",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 18709459000000,
+          "p_us": 1002000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 18710537000000,
+          "opt_end_us": 18711539000000
+        },
+        {
+          "task_id": "Lift 25",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 18710533000000,
+          "p_us": 234000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 18753255000000,
+          "opt_end_us": 18753489000000
+        },
+        {
+          "task_id": "Lift 26",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 18710533000000,
+          "p_us": 288000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 18753489000000,
+          "opt_end_us": 18753777000000
+        }
+      ],
+      "setup_us": 0
+    },
+    {
+      "stage": 5,
+      "bound": {
+        "microseconds": 22311472000000,
+        "exact_days": "1394467/5400"
+      },
+      "increment": {
+        "microseconds": 3212095000000,
+        "exact_days": "642419/17280"
+      },
+      "completed": true,
+      "nodes_explored": 19,
+      "seconds": 0.001756582991220057,
+      "witness": [
+        {
+          "task_id": "Lift 2",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 19099377000000,
+          "p_us": 28908000000,
+          "q_tail_us": 3147018000000,
+          "opt_crane": -1,
+          "opt_start_us": 19099377000000,
+          "opt_end_us": 19128285000000
+        },
+        {
+          "task_id": "Lift 1",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 19099377000000,
+          "p_us": 29014000000,
+          "q_tail_us": 3147079000000,
+          "opt_crane": -1,
+          "opt_start_us": 19128285000000,
+          "opt_end_us": 19157299000000
+        },
+        {
+          "task_id": "Lift 3",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 21288285000000,
+          "p_us": 36108000000,
+          "q_tail_us": 950910000000,
+          "opt_crane": -1,
+          "opt_start_us": 21288285000000,
+          "opt_end_us": 21324393000000
+        },
+        {
+          "task_id": "Lift 4",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 21288391000000,
+          "p_us": 36214000000,
+          "q_tail_us": 950865000000,
+          "opt_crane": -1,
+          "opt_start_us": 21324393000000,
+          "opt_end_us": 21360607000000
+        },
+        {
+          "task_id": "Lift 5",
+          "kind": 4,
+          "cranes": 1,
+          "r_us": 21929193000000,
+          "p_us": 510000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": 0,
+          "opt_start_us": 21929193000000,
+          "opt_end_us": 21929703000000
+        },
+        {
+          "task_id": "Lift 6",
+          "kind": 4,
+          "cranes": 1,
+          "r_us": 21929193000000,
+          "p_us": 510000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": 0,
+          "opt_start_us": 21929193000000,
+          "opt_end_us": 21929703000000
+        },
+        {
+          "task_id": "Lift 7",
+          "kind": 4,
+          "cranes": 1,
+          "r_us": 21929405000000,
+          "p_us": 465000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": 0,
+          "opt_start_us": 21965407000000,
+          "opt_end_us": 21965872000000
+        },
+        {
+          "task_id": "Lift 8",
+          "kind": 4,
+          "cranes": 1,
+          "r_us": 21929405000000,
+          "p_us": 465000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": 0,
+          "opt_start_us": 21965407000000,
+          "opt_end_us": 21965872000000
+        }
+      ],
+      "setup_us": 0
+    },
+    {
+      "stage": 6,
+      "bound": {
+        "microseconds": 25110365000000,
+        "exact_days": "5022073/17280"
+      },
+      "increment": {
+        "microseconds": 2798893000000,
+        "exact_days": "2798893/86400"
+      },
+      "completed": true,
+      "nodes_explored": 16,
+      "seconds": 0.00197275000391528,
+      "witness": [
+        {
+          "task_id": "Lift 1",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 22311472000000,
+          "p_us": 18145000000,
+          "q_tail_us": 2780748000000,
+          "opt_crane": 0,
+          "opt_start_us": 22311472000000,
+          "opt_end_us": 22329617000000
+        },
+        {
+          "task_id": "Lift 2",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 22416017000000,
+          "p_us": 18146000000,
+          "q_tail_us": 2676202000000,
+          "opt_crane": 0,
+          "opt_start_us": 22416017000000,
+          "opt_end_us": 22434163000000
+        },
+        {
+          "task_id": "Lift 3",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 22520563000000,
+          "p_us": 18129000000,
+          "q_tail_us": 2571673000000,
+          "opt_crane": 0,
+          "opt_start_us": 22520563000000,
+          "opt_end_us": 22538692000000
+        },
+        {
+          "task_id": "Lift 4",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 22538692000000,
+          "p_us": 14478000000,
+          "q_tail_us": 2557195000000,
+          "opt_crane": 0,
+          "opt_start_us": 22538692000000,
+          "opt_end_us": 22553170000000
+        },
+        {
+          "task_id": "Lift 5",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 22812370000000,
+          "p_us": 21732000000,
+          "q_tail_us": 2276263000000,
+          "opt_crane": 0,
+          "opt_start_us": 22812370000000,
+          "opt_end_us": 22834102000000
+        },
+        {
+          "task_id": "Lift 6",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 23093302000000,
+          "p_us": 25347000000,
+          "q_tail_us": 1991716000000,
+          "opt_crane": 0,
+          "opt_start_us": 23093302000000,
+          "opt_end_us": 23118649000000
+        },
+        {
+          "task_id": "Lift 7",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 23118649000000,
+          "p_us": 25282000000,
+          "q_tail_us": 1966434000000,
+          "opt_crane": 0,
+          "opt_start_us": 23118649000000,
+          "opt_end_us": 23143931000000
+        },
+        {
+          "task_id": "Lift 8",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 23403131000000,
+          "p_us": 18114000000,
+          "q_tail_us": 1689120000000,
+          "opt_crane": 0,
+          "opt_start_us": 23403131000000,
+          "opt_end_us": 23421245000000
+        },
+        {
+          "task_id": "Lift 9",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 23680445000000,
+          "p_us": 10942000000,
+          "q_tail_us": 1418978000000,
+          "opt_crane": 0,
+          "opt_start_us": 23680445000000,
+          "opt_end_us": 23691387000000
+        },
+        {
+          "task_id": "Lift 10",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 23691387000000,
+          "p_us": 10886000000,
+          "q_tail_us": 1408092000000,
+          "opt_crane": 0,
+          "opt_start_us": 23691387000000,
+          "opt_end_us": 23702273000000
+        },
+        {
+          "task_id": "Lift 11",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 23961473000000,
+          "p_us": 36132000000,
+          "q_tail_us": 1112760000000,
+          "opt_crane": 0,
+          "opt_start_us": 23961473000000,
+          "opt_end_us": 23997605000000
+        },
+        {
+          "task_id": "Lift 12",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 24256805000000,
+          "p_us": 32547000000,
+          "q_tail_us": 821013000000,
+          "opt_crane": 0,
+          "opt_start_us": 24256805000000,
+          "opt_end_us": 24289352000000
+        },
+        {
+          "task_id": "Lift 13",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 24289352000000,
+          "p_us": 32492000000,
+          "q_tail_us": 788521000000,
+          "opt_crane": 0,
+          "opt_start_us": 24289352000000,
+          "opt_end_us": 24321844000000
+        },
+        {
+          "task_id": "Lift 14",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 24753844000000,
+          "p_us": 10921000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": 0,
+          "opt_start_us": 24753844000000,
+          "opt_end_us": 24764765000000
+        },
+        {
+          "task_id": "Lift 15",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 24753844000000,
+          "p_us": 10908000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": 0,
+          "opt_start_us": 24753844000000,
+          "opt_end_us": 24764752000000
+        }
+      ],
+      "setup_us": 0
+    },
+    {
+      "stage": 7,
+      "bound": {
+        "microseconds": 29467042000000,
+        "exact_days": "14733521/43200"
+      },
+      "increment": {
+        "microseconds": 4356677000000,
+        "exact_days": "4356677/86400"
+      },
+      "completed": true,
+      "nodes_explored": 29,
+      "seconds": 0.0022084589872974902,
+      "witness": [
+        {
+          "task_id": "Lift 1",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 25110365000000,
+          "p_us": 18200000000,
+          "q_tail_us": 4337483000000,
+          "opt_crane": 0,
+          "opt_start_us": 25110365000000,
+          "opt_end_us": 25128565000000
+        },
+        {
+          "task_id": "Lift 2",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 25128565000000,
+          "p_us": 18245000000,
+          "q_tail_us": 4319238000000,
+          "opt_crane": 0,
+          "opt_start_us": 25128565000000,
+          "opt_end_us": 25146810000000
+        },
+        {
+          "task_id": "Lift 3",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 25233210000000,
+          "p_us": 21800000000,
+          "q_tail_us": 4211038000000,
+          "opt_crane": 0,
+          "opt_start_us": 25233210000000,
+          "opt_end_us": 25255010000000
+        },
+        {
+          "task_id": "Lift 4",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 25255010000000,
+          "p_us": 21845000000,
+          "q_tail_us": 4189193000000,
+          "opt_crane": 0,
+          "opt_start_us": 25255010000000,
+          "opt_end_us": 25276855000000
+        },
+        {
+          "task_id": "Lift 5",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 25622455000000,
+          "p_us": 21814000000,
+          "q_tail_us": 3821779000000,
+          "opt_crane": -1,
+          "opt_start_us": 25622455000000,
+          "opt_end_us": 25644269000000
+        },
+        {
+          "task_id": "Lift 6",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 26249069000000,
+          "p_us": 21858000000,
+          "q_tail_us": 3195121000000,
+          "opt_crane": -1,
+          "opt_start_us": 26249069000000,
+          "opt_end_us": 26270927000000
+        },
+        {
+          "task_id": "Lift 7",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 26357327000000,
+          "p_us": 21816000000,
+          "q_tail_us": 3086905000000,
+          "opt_crane": -1,
+          "opt_start_us": 26357327000000,
+          "opt_end_us": 26379143000000
+        },
+        {
+          "task_id": "Lift 8",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 26379143000000,
+          "p_us": 21773000000,
+          "q_tail_us": 3065132000000,
+          "opt_crane": -1,
+          "opt_start_us": 26379143000000,
+          "opt_end_us": 26400916000000
+        },
+        {
+          "task_id": "Lift 9",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 27178516000000,
+          "p_us": 21845000000,
+          "q_tail_us": 2265687000000,
+          "opt_crane": 0,
+          "opt_start_us": 27178516000000,
+          "opt_end_us": 27200361000000
+        },
+        {
+          "task_id": "Lift 10",
+          "kind": 3,
+          "cranes": 1,
+          "r_us": 27178516000000,
+          "p_us": 21783000000,
+          "q_tail_us": 2265687000000,
+          "opt_crane": 0,
+          "opt_start_us": 27178516000000,
+          "opt_end_us": 27200299000000
+        },
+        {
+          "task_id": "Lift 11",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 27200361000000,
+          "p_us": 18217000000,
+          "q_tail_us": 2247470000000,
+          "opt_crane": -1,
+          "opt_start_us": 27200361000000,
+          "opt_end_us": 27218578000000
+        },
+        {
+          "task_id": "Lift 12",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 29119378000000,
+          "p_us": 1070000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 29119378000000,
+          "opt_end_us": 29120448000000
+        },
+        {
+          "task_id": "Lift 13",
+          "kind": 4,
+          "cranes": 2,
+          "r_us": 29119378000000,
+          "p_us": 994000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": -1,
+          "opt_start_us": 29120448000000,
+          "opt_end_us": 29121442000000
+        }
+      ],
+      "setup_us": 0
+    },
+    {
+      "stage": 8,
+      "bound": {
+        "microseconds": 32643153000000,
+        "exact_days": "3627017/9600"
+      },
+      "increment": {
+        "microseconds": 3176111000000,
+        "exact_days": "3176111/86400"
+      },
+      "completed": true,
+      "nodes_explored": 5,
+      "seconds": 0.0014896249922458082,
+      "witness": [
+        {
+          "task_id": "Lift 1",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 29467042000000,
+          "p_us": 29018000000,
+          "q_tail_us": 3147093000000,
+          "opt_crane": -1,
+          "opt_start_us": 29467042000000,
+          "opt_end_us": 29496060000000
+        },
+        {
+          "task_id": "Lift 2",
+          "kind": 3,
+          "cranes": 2,
+          "r_us": 31656060000000,
+          "p_us": 36218000000,
+          "q_tail_us": 950875000000,
+          "opt_crane": -1,
+          "opt_start_us": 31656060000000,
+          "opt_end_us": 31692278000000
+        },
+        {
+          "task_id": "Lift 3",
+          "kind": 4,
+          "cranes": 1,
+          "r_us": 32297078000000,
+          "p_us": 475000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": 0,
+          "opt_start_us": 32297078000000,
+          "opt_end_us": 32297553000000
+        },
+        {
+          "task_id": "Lift 4",
+          "kind": 4,
+          "cranes": 1,
+          "r_us": 32297078000000,
+          "p_us": 475000000,
+          "q_tail_us": 345600000000,
+          "opt_crane": 0,
+          "opt_start_us": 32297078000000,
+          "opt_end_us": 32297553000000
+        }
+      ],
+      "setup_us": 0
+    }
+  ],
+  "L2_work_us": {
+    "joint_ordinary": "2234227152900",
+    "direct_loaded": 261574000000,
+    "empty_returns": 146647000000
+  },
+  "reference_checks": [
+    {
+      "schedule": "Reference 1",
+      "stage": 1,
+      "observed_us": 5735838093852,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 37934093852
+    },
+    {
+      "schedule": "Reference 1",
+      "stage": 2,
+      "observed_us": 10796783830752,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 450846830752
+    },
+    {
+      "schedule": "Reference 1",
+      "stage": 3,
+      "observed_us": 16038303543211,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1336745543211
+    },
+    {
+      "schedule": "Reference 1",
+      "stage": 4,
+      "observed_us": 20968855497385,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1869478497385
+    },
+    {
+      "schedule": "Reference 1",
+      "stage": 5,
+      "observed_us": 24968480725150,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2657008725150
+    },
+    {
+      "schedule": "Reference 1",
+      "stage": 6,
+      "observed_us": 28378197666060,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3267832666060
+    },
+    {
+      "schedule": "Reference 1",
+      "stage": 7,
+      "observed_us": 33032073585963,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3565031585963
+    },
+    {
+      "schedule": "Reference 1",
+      "stage": 8,
+      "observed_us": 37109379469271,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 4466226469271
+    },
+    {
+      "schedule": "Reference 2",
+      "stage": 1,
+      "observed_us": 5804877469363,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 106973469363
+    },
+    {
+      "schedule": "Reference 2",
+      "stage": 2,
+      "observed_us": 11133761828177,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 787824828177
+    },
+    {
+      "schedule": "Reference 2",
+      "stage": 3,
+      "observed_us": 16854077163417,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2152519163417
+    },
+    {
+      "schedule": "Reference 2",
+      "stage": 4,
+      "observed_us": 21944661830298,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 2845284830298
+    },
+    {
+      "schedule": "Reference 2",
+      "stage": 5,
+      "observed_us": 25820226116178,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 3508754116178
+    },
+    {
+      "schedule": "Reference 2",
+      "stage": 6,
+      "observed_us": 29408623107181,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 4298258107181
+    },
+    {
+      "schedule": "Reference 2",
+      "stage": 7,
+      "observed_us": 34190737471482,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 4723695471482
+    },
+    {
+      "schedule": "Reference 2",
+      "stage": 8,
+      "observed_us": 38464540386066,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 5821387386066
+    }
+  ],
+  "reference_violations": 0,
+  "archived_schedule_checks": [
+    {
+      "schedule": "Archived Schedule 1",
+      "stage": 1,
+      "observed_us": 5777185017081,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 79281017081
+    },
+    {
+      "schedule": "Archived Schedule 1",
+      "stage": 2,
+      "observed_us": 10742350198575,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 396413198575
+    },
+    {
+      "schedule": "Archived Schedule 1",
+      "stage": 3,
+      "observed_us": 15899190706963,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1197632706963
+    },
+    {
+      "schedule": "Archived Schedule 1",
+      "stage": 4,
+      "observed_us": 20689237341097,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1589860341097
+    },
+    {
+      "schedule": "Archived Schedule 1",
+      "stage": 5,
+      "observed_us": 24478319656119,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2166847656119
+    },
+    {
+      "schedule": "Archived Schedule 1",
+      "stage": 6,
+      "observed_us": 28491067901044,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3380702901044
+    },
+    {
+      "schedule": "Archived Schedule 1",
+      "stage": 7,
+      "observed_us": 33031710640060,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3564668640060
+    },
+    {
+      "schedule": "Archived Schedule 1",
+      "stage": 8,
+      "observed_us": 36698736123263,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 4055583123263
+    },
+    {
+      "schedule": "Archived Schedule 2",
+      "stage": 1,
+      "observed_us": 5808831877465,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 110927877465
+    },
+    {
+      "schedule": "Archived Schedule 2",
+      "stage": 2,
+      "observed_us": 11275769340558,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 929832340558
+    },
+    {
+      "schedule": "Archived Schedule 2",
+      "stage": 3,
+      "observed_us": 16698529209853,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1996971209853
+    },
+    {
+      "schedule": "Archived Schedule 2",
+      "stage": 4,
+      "observed_us": 21896934092781,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 2797557092781
+    },
+    {
+      "schedule": "Archived Schedule 2",
+      "stage": 5,
+      "observed_us": 25767455567303,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 3455983567303
+    },
+    {
+      "schedule": "Archived Schedule 2",
+      "stage": 6,
+      "observed_us": 29494229244691,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 4383864244691
+    },
+    {
+      "schedule": "Archived Schedule 2",
+      "stage": 7,
+      "observed_us": 34068482325757,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 4601440325757
+    },
+    {
+      "schedule": "Archived Schedule 2",
+      "stage": 8,
+      "observed_us": 38563246316164,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 5920093316164
+    },
+    {
+      "schedule": "Archived Schedule 3",
+      "stage": 1,
+      "observed_us": 5829916061170,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 132012061170
+    },
+    {
+      "schedule": "Archived Schedule 3",
+      "stage": 2,
+      "observed_us": 11224624930851,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 878687930851
+    },
+    {
+      "schedule": "Archived Schedule 3",
+      "stage": 3,
+      "observed_us": 17578567538150,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2877009538150
+    },
+    {
+      "schedule": "Archived Schedule 3",
+      "stage": 4,
+      "observed_us": 23342104230478,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 4242727230478
+    },
+    {
+      "schedule": "Archived Schedule 3",
+      "stage": 5,
+      "observed_us": 27564064662756,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 5252592662756
+    },
+    {
+      "schedule": "Archived Schedule 3",
+      "stage": 6,
+      "observed_us": 32792276989767,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 7681911989767
+    },
+    {
+      "schedule": "Archived Schedule 3",
+      "stage": 7,
+      "observed_us": 37278180555372,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 7811138555372
+    },
+    {
+      "schedule": "Archived Schedule 3",
+      "stage": 8,
+      "observed_us": 42157468574089,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 9514315574089
+    },
+    {
+      "schedule": "Archived Schedule 4",
+      "stage": 1,
+      "observed_us": 5787254017081,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 89350017081
+    },
+    {
+      "schedule": "Archived Schedule 4",
+      "stage": 2,
+      "observed_us": 11011628245078,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 665691245078
+    },
+    {
+      "schedule": "Archived Schedule 4",
+      "stage": 3,
+      "observed_us": 16308179610022,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1606621610022
+    },
+    {
+      "schedule": "Archived Schedule 4",
+      "stage": 4,
+      "observed_us": 21108183048657,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 2008806048657
+    },
+    {
+      "schedule": "Archived Schedule 4",
+      "stage": 5,
+      "observed_us": 24984181683011,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2672709683011
+    },
+    {
+      "schedule": "Archived Schedule 4",
+      "stage": 6,
+      "observed_us": 28805034212083,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3694669212083
+    },
+    {
+      "schedule": "Archived Schedule 4",
+      "stage": 7,
+      "observed_us": 33456183866456,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3989141866456
+    },
+    {
+      "schedule": "Archived Schedule 4",
+      "stage": 8,
+      "observed_us": 37088865323122,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 4445712323122
+    },
+    {
+      "schedule": "Archived Schedule 5",
+      "stage": 1,
+      "observed_us": 6073187000000,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 375283000000
+    },
+    {
+      "schedule": "Archived Schedule 5",
+      "stage": 2,
+      "observed_us": 11401452876232,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 1055515876232
+    },
+    {
+      "schedule": "Archived Schedule 5",
+      "stage": 3,
+      "observed_us": 17080229957862,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2378671957862
+    },
+    {
+      "schedule": "Archived Schedule 5",
+      "stage": 4,
+      "observed_us": 22214110906456,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 3114733906456
+    },
+    {
+      "schedule": "Archived Schedule 5",
+      "stage": 5,
+      "observed_us": 26341832958642,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 4030360958642
+    },
+    {
+      "schedule": "Archived Schedule 5",
+      "stage": 6,
+      "observed_us": 30379110283035,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 5268745283035
+    },
+    {
+      "schedule": "Archived Schedule 5",
+      "stage": 7,
+      "observed_us": 34959168777678,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 5492126777678
+    },
+    {
+      "schedule": "Archived Schedule 5",
+      "stage": 8,
+      "observed_us": 39270963217273,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 6627810217273
+    },
+    {
+      "schedule": "Archived Schedule 6",
+      "stage": 1,
+      "observed_us": 5782129011548,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 84225011548
+    },
+    {
+      "schedule": "Archived Schedule 6",
+      "stage": 2,
+      "observed_us": 10809657571817,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 463720571817
+    },
+    {
+      "schedule": "Archived Schedule 6",
+      "stage": 3,
+      "observed_us": 15978174713767,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1276616713767
+    },
+    {
+      "schedule": "Archived Schedule 6",
+      "stage": 4,
+      "observed_us": 20818033748019,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1718656748019
+    },
+    {
+      "schedule": "Archived Schedule 6",
+      "stage": 5,
+      "observed_us": 24856456915811,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2544984915811
+    },
+    {
+      "schedule": "Archived Schedule 6",
+      "stage": 6,
+      "observed_us": 28797249842393,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3686884842393
+    },
+    {
+      "schedule": "Archived Schedule 6",
+      "stage": 7,
+      "observed_us": 33327533170279,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3860491170279
+    },
+    {
+      "schedule": "Archived Schedule 7",
+      "stage": 1,
+      "observed_us": 5793753490069,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 95849490069
+    },
+    {
+      "schedule": "Archived Schedule 7",
+      "stage": 2,
+      "observed_us": 11457774652271,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 1111837652271
+    },
+    {
+      "schedule": "Archived Schedule 7",
+      "stage": 3,
+      "observed_us": 17838206974904,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 3136648974904
+    },
+    {
+      "schedule": "Archived Schedule 7",
+      "stage": 4,
+      "observed_us": 23467297396637,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 4367920396637
+    },
+    {
+      "schedule": "Archived Schedule 7",
+      "stage": 5,
+      "observed_us": 27647692299196,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 5336220299196
+    },
+    {
+      "schedule": "Archived Schedule 7",
+      "stage": 6,
+      "observed_us": 32868135944057,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 7757770944057
+    },
+    {
+      "schedule": "Archived Schedule 7",
+      "stage": 7,
+      "observed_us": 37276357170095,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 7809315170095
+    },
+    {
+      "schedule": "Archived Schedule 7",
+      "stage": 8,
+      "observed_us": 42081590590179,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 9438437590179
+    },
+    {
+      "schedule": "Archived Schedule 8",
+      "stage": 1,
+      "observed_us": 5783898000000,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 85994000000
+    },
+    {
+      "schedule": "Archived Schedule 8",
+      "stage": 2,
+      "observed_us": 10902020561159,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 556083561159
+    },
+    {
+      "schedule": "Archived Schedule 8",
+      "stage": 3,
+      "observed_us": 16032960532550,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1331402532550
+    },
+    {
+      "schedule": "Archived Schedule 8",
+      "stage": 4,
+      "observed_us": 21030305368251,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1930928368251
+    },
+    {
+      "schedule": "Archived Schedule 8",
+      "stage": 5,
+      "observed_us": 24819426009751,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2507954009751
+    },
+    {
+      "schedule": "Archived Schedule 8",
+      "stage": 6,
+      "observed_us": 28637435290824,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3527070290824
+    },
+    {
+      "schedule": "Archived Schedule 8",
+      "stage": 7,
+      "observed_us": 33313675926608,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3846633926608
+    },
+    {
+      "schedule": "Archived Schedule 8",
+      "stage": 8,
+      "observed_us": 37100334499423,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 4457181499423
+    },
+    {
+      "schedule": "Archived Schedule 9",
+      "stage": 1,
+      "observed_us": 5972466949564,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 274562949564
+    },
+    {
+      "schedule": "Archived Schedule 9",
+      "stage": 2,
+      "observed_us": 11421241608241,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 1075304608241
+    },
+    {
+      "schedule": "Archived Schedule 9",
+      "stage": 3,
+      "observed_us": 17115455881503,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2413897881503
+    },
+    {
+      "schedule": "Archived Schedule 9",
+      "stage": 4,
+      "observed_us": 22331541503417,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 3232164503417
+    },
+    {
+      "schedule": "Archived Schedule 9",
+      "stage": 5,
+      "observed_us": 26511587042875,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 4200115042875
+    },
+    {
+      "schedule": "Archived Schedule 9",
+      "stage": 6,
+      "observed_us": 30040980395783,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 4930615395783
+    },
+    {
+      "schedule": "Archived Schedule 9",
+      "stage": 7,
+      "observed_us": 34553238284314,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 5086196284314
+    },
+    {
+      "schedule": "Archived Schedule 9",
+      "stage": 8,
+      "observed_us": 39016578943201,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 6373425943201
+    },
+    {
+      "schedule": "Archived Schedule 10",
+      "stage": 1,
+      "observed_us": 5807601952748,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 109697952748
+    },
+    {
+      "schedule": "Archived Schedule 10",
+      "stage": 2,
+      "observed_us": 11592673800918,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 1246736800918
+    },
+    {
+      "schedule": "Archived Schedule 10",
+      "stage": 3,
+      "observed_us": 17851549175716,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 3149991175716
+    },
+    {
+      "schedule": "Archived Schedule 10",
+      "stage": 4,
+      "observed_us": 23878131955487,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 4778754955487
+    },
+    {
+      "schedule": "Archived Schedule 10",
+      "stage": 5,
+      "observed_us": 28235868900445,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 5924396900445
+    },
+    {
+      "schedule": "Archived Schedule 10",
+      "stage": 6,
+      "observed_us": 33198106051469,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 8087741051469
+    },
+    {
+      "schedule": "Archived Schedule 10",
+      "stage": 7,
+      "observed_us": 37873325739359,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 8406283739359
+    },
+    {
+      "schedule": "Archived Schedule 10",
+      "stage": 8,
+      "observed_us": 42328138480347,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 9684985480347
+    },
+    {
+      "schedule": "Archived Schedule 11",
+      "stage": 1,
+      "observed_us": 5781444162175,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 83540162175
+    },
+    {
+      "schedule": "Archived Schedule 11",
+      "stage": 2,
+      "observed_us": 11026015034075,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 680078034075
+    },
+    {
+      "schedule": "Archived Schedule 11",
+      "stage": 3,
+      "observed_us": 16383797587529,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1682239587529
+    },
+    {
+      "schedule": "Archived Schedule 11",
+      "stage": 4,
+      "observed_us": 21206153436472,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 2106776436472
+    },
+    {
+      "schedule": "Archived Schedule 11",
+      "stage": 5,
+      "observed_us": 24844768916408,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2533296916408
+    },
+    {
+      "schedule": "Archived Schedule 11",
+      "stage": 6,
+      "observed_us": 29490092137815,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 4379727137815
+    },
+    {
+      "schedule": "Archived Schedule 11",
+      "stage": 7,
+      "observed_us": 34101731206957,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 4634689206957
+    },
+    {
+      "schedule": "Archived Schedule 11",
+      "stage": 8,
+      "observed_us": 37719293667275,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 5076140667275
+    },
+    {
+      "schedule": "Archived Schedule 12",
+      "stage": 1,
+      "observed_us": 5749712036011,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 51808036011
+    },
+    {
+      "schedule": "Archived Schedule 12",
+      "stage": 2,
+      "observed_us": 10844461741324,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 498524741324
+    },
+    {
+      "schedule": "Archived Schedule 12",
+      "stage": 3,
+      "observed_us": 16093478447884,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1391920447884
+    },
+    {
+      "schedule": "Archived Schedule 12",
+      "stage": 4,
+      "observed_us": 21049943540596,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1950566540596
+    },
+    {
+      "schedule": "Archived Schedule 12",
+      "stage": 5,
+      "observed_us": 24999204872738,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2687732872738
+    },
+    {
+      "schedule": "Archived Schedule 12",
+      "stage": 6,
+      "observed_us": 28833489390555,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3723124390555
+    },
+    {
+      "schedule": "Archived Schedule 12",
+      "stage": 7,
+      "observed_us": 33342481468821,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3875439468821
+    },
+    {
+      "schedule": "Archived Schedule 13",
+      "stage": 1,
+      "observed_us": 5754188000000,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 56284000000
+    },
+    {
+      "schedule": "Archived Schedule 13",
+      "stage": 2,
+      "observed_us": 10881652243294,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 535715243294
+    },
+    {
+      "schedule": "Archived Schedule 13",
+      "stage": 3,
+      "observed_us": 15998410292997,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1296852292997
+    },
+    {
+      "schedule": "Archived Schedule 13",
+      "stage": 4,
+      "observed_us": 20902282607171,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1802905607171
+    },
+    {
+      "schedule": "Archived Schedule 13",
+      "stage": 5,
+      "observed_us": 24710996116011,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2399524116011
+    },
+    {
+      "schedule": "Archived Schedule 13",
+      "stage": 6,
+      "observed_us": 28394513818551,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3284148818551
+    },
+    {
+      "schedule": "Archived Schedule 13",
+      "stage": 7,
+      "observed_us": 32893290751474,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3426248751474
+    },
+    {
+      "schedule": "Archived Schedule 13",
+      "stage": 8,
+      "observed_us": 36940080551277,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 4296927551277
+    },
+    {
+      "schedule": "Archived Schedule 14",
+      "stage": 1,
+      "observed_us": 5706520223441,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 8616223441
+    },
+    {
+      "schedule": "Archived Schedule 14",
+      "stage": 2,
+      "observed_us": 10790278630009,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 444341630009
+    },
+    {
+      "schedule": "Archived Schedule 14",
+      "stage": 3,
+      "observed_us": 16069883053577,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1368325053577
+    },
+    {
+      "schedule": "Archived Schedule 14",
+      "stage": 4,
+      "observed_us": 21071921580872,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1972544580872
+    },
+    {
+      "schedule": "Archived Schedule 14",
+      "stage": 5,
+      "observed_us": 25066626915795,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2755154915795
+    },
+    {
+      "schedule": "Archived Schedule 14",
+      "stage": 6,
+      "observed_us": 29027002598145,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3916637598145
+    },
+    {
+      "schedule": "Archived Schedule 15",
+      "stage": 1,
+      "observed_us": 5956931695526,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 259027695526
+    },
+    {
+      "schedule": "Archived Schedule 15",
+      "stage": 2,
+      "observed_us": 11572104402657,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 1226167402657
+    },
+    {
+      "schedule": "Archived Schedule 15",
+      "stage": 3,
+      "observed_us": 17216448816996,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2514890816996
+    },
+    {
+      "schedule": "Archived Schedule 15",
+      "stage": 4,
+      "observed_us": 22432625455991,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 3333248455991
+    },
+    {
+      "schedule": "Archived Schedule 15",
+      "stage": 5,
+      "observed_us": 26456817740943,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 4145345740943
+    },
+    {
+      "schedule": "Archived Schedule 15",
+      "stage": 6,
+      "observed_us": 30363135421464,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 5252770421464
+    },
+    {
+      "schedule": "Archived Schedule 15",
+      "stage": 7,
+      "observed_us": 35181544342684,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 5714502342684
+    },
+    {
+      "schedule": "Archived Schedule 15",
+      "stage": 8,
+      "observed_us": 39647884986803,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 7004731986803
+    },
+    {
+      "schedule": "Archived Schedule 16",
+      "stage": 1,
+      "observed_us": 5784486000000,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 86582000000
+    },
+    {
+      "schedule": "Archived Schedule 16",
+      "stage": 2,
+      "observed_us": 10923757734288,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 577820734288
+    },
+    {
+      "schedule": "Archived Schedule 16",
+      "stage": 3,
+      "observed_us": 16179706997397,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1478148997397
+    },
+    {
+      "schedule": "Archived Schedule 16",
+      "stage": 4,
+      "observed_us": 21043170923272,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1943793923272
+    },
+    {
+      "schedule": "Archived Schedule 16",
+      "stage": 5,
+      "observed_us": 25174468941753,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2862996941753
+    },
+    {
+      "schedule": "Archived Schedule 16",
+      "stage": 6,
+      "observed_us": 29221649111128,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 4111284111128
+    },
+    {
+      "schedule": "Archived Schedule 16",
+      "stage": 7,
+      "observed_us": 33736805198978,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 4269763198978
+    },
+    {
+      "schedule": "Archived Schedule 16",
+      "stage": 8,
+      "observed_us": 37851872423945,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 5208719423945
+    },
+    {
+      "schedule": "Archived Schedule 17",
+      "stage": 1,
+      "observed_us": 5824028744602,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 126124744602
+    },
+    {
+      "schedule": "Archived Schedule 17",
+      "stage": 2,
+      "observed_us": 11174439648151,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 828502648151
+    },
+    {
+      "schedule": "Archived Schedule 17",
+      "stage": 3,
+      "observed_us": 17656460331065,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2954902331065
+    },
+    {
+      "schedule": "Archived Schedule 17",
+      "stage": 4,
+      "observed_us": 23262903650219,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 4163526650219
+    },
+    {
+      "schedule": "Archived Schedule 17",
+      "stage": 5,
+      "observed_us": 27613169363431,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 5301697363431
+    },
+    {
+      "schedule": "Archived Schedule 17",
+      "stage": 6,
+      "observed_us": 32461588902181,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 7351223902181
+    },
+    {
+      "schedule": "Archived Schedule 17",
+      "stage": 7,
+      "observed_us": 36933892366725,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 7466850366725
+    },
+    {
+      "schedule": "Archived Schedule 17",
+      "stage": 8,
+      "observed_us": 41441750320517,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 8798597320517
+    },
+    {
+      "schedule": "Archived Schedule 18",
+      "stage": 1,
+      "observed_us": 5780232531446,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 82328531446
+    },
+    {
+      "schedule": "Archived Schedule 18",
+      "stage": 2,
+      "observed_us": 11096683307660,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 750746307660
+    },
+    {
+      "schedule": "Archived Schedule 18",
+      "stage": 3,
+      "observed_us": 16391149372664,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1689591372664
+    },
+    {
+      "schedule": "Archived Schedule 18",
+      "stage": 4,
+      "observed_us": 21870461003477,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 2771084003477
+    },
+    {
+      "schedule": "Archived Schedule 18",
+      "stage": 5,
+      "observed_us": 25827912719352,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 3516440719352
+    },
+    {
+      "schedule": "Archived Schedule 18",
+      "stage": 6,
+      "observed_us": 29747443856242,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 4637078856242
+    },
+    {
+      "schedule": "Archived Schedule 18",
+      "stage": 7,
+      "observed_us": 34502496365824,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 5035454365824
+    },
+    {
+      "schedule": "Archived Schedule 19",
+      "stage": 1,
+      "observed_us": 5776320162175,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 78416162175
+    },
+    {
+      "schedule": "Archived Schedule 19",
+      "stage": 2,
+      "observed_us": 10756092103157,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 410155103157
+    },
+    {
+      "schedule": "Archived Schedule 19",
+      "stage": 3,
+      "observed_us": 15806808270180,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1105250270180
+    },
+    {
+      "schedule": "Archived Schedule 19",
+      "stage": 4,
+      "observed_us": 20704054010900,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1604677010900
+    },
+    {
+      "schedule": "Archived Schedule 19",
+      "stage": 5,
+      "observed_us": 24642673298563,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2331201298563
+    },
+    {
+      "schedule": "Archived Schedule 19",
+      "stage": 6,
+      "observed_us": 28266130607019,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3155765607019
+    },
+    {
+      "schedule": "Archived Schedule 19",
+      "stage": 7,
+      "observed_us": 32773893422387,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3306851422387
+    },
+    {
+      "schedule": "Archived Schedule 19",
+      "stage": 8,
+      "observed_us": 36776512983935,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 4133359983935
+    },
+    {
+      "schedule": "Archived Schedule 20",
+      "stage": 1,
+      "observed_us": 5999777312792,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 301873312792
+    },
+    {
+      "schedule": "Archived Schedule 20",
+      "stage": 2,
+      "observed_us": 11380787031982,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 1034850031982
+    },
+    {
+      "schedule": "Archived Schedule 20",
+      "stage": 3,
+      "observed_us": 17090605616858,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2389047616858
+    },
+    {
+      "schedule": "Archived Schedule 20",
+      "stage": 4,
+      "observed_us": 22385308548496,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 3285931548496
+    },
+    {
+      "schedule": "Archived Schedule 20",
+      "stage": 5,
+      "observed_us": 26415746813753,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 4104274813753
+    },
+    {
+      "schedule": "Archived Schedule 20",
+      "stage": 6,
+      "observed_us": 30585695407138,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 5475330407138
+    },
+    {
+      "schedule": "Archived Schedule 20",
+      "stage": 7,
+      "observed_us": 35115033918766,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 5647991918766
+    },
+    {
+      "schedule": "Archived Schedule 20",
+      "stage": 8,
+      "observed_us": 39619130650228,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 6975977650228
+    },
+    {
+      "schedule": "Archived Schedule 21",
+      "stage": 1,
+      "observed_us": 5784989000000,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 87085000000
+    },
+    {
+      "schedule": "Archived Schedule 21",
+      "stage": 2,
+      "observed_us": 10882202002021,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 536265002021
+    },
+    {
+      "schedule": "Archived Schedule 21",
+      "stage": 3,
+      "observed_us": 16055805888381,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1354247888381
+    },
+    {
+      "schedule": "Archived Schedule 21",
+      "stage": 4,
+      "observed_us": 21048794609396,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1949417609396
+    },
+    {
+      "schedule": "Archived Schedule 21",
+      "stage": 5,
+      "observed_us": 24972291997344,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2660819997344
+    },
+    {
+      "schedule": "Archived Schedule 21",
+      "stage": 6,
+      "observed_us": 28997909439902,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3887544439902
+    },
+    {
+      "schedule": "Archived Schedule 21",
+      "stage": 7,
+      "observed_us": 33447012010068,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3979970010068
+    },
+    {
+      "schedule": "Archived Schedule 21",
+      "stage": 8,
+      "observed_us": 37288867745959,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 4645714745959
+    },
+    {
+      "schedule": "Archived Schedule 22",
+      "stage": 1,
+      "observed_us": 5831466363170,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 133562363170
+    },
+    {
+      "schedule": "Archived Schedule 22",
+      "stage": 2,
+      "observed_us": 11238008959859,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 892071959859
+    },
+    {
+      "schedule": "Archived Schedule 22",
+      "stage": 3,
+      "observed_us": 16719774690079,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2018216690079
+    },
+    {
+      "schedule": "Archived Schedule 22",
+      "stage": 4,
+      "observed_us": 21752326499640,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 2652949499640
+    },
+    {
+      "schedule": "Archived Schedule 22",
+      "stage": 5,
+      "observed_us": 25653026396075,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 3341554396075
+    },
+    {
+      "schedule": "Archived Schedule 22",
+      "stage": 6,
+      "observed_us": 29382771422804,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 4272406422804
+    },
+    {
+      "schedule": "Archived Schedule 22",
+      "stage": 7,
+      "observed_us": 33944427696711,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 4477385696711
+    },
+    {
+      "schedule": "Archived Schedule 22",
+      "stage": 8,
+      "observed_us": 38041908966376,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 5398755966376
+    },
+    {
+      "schedule": "Archived Schedule 23",
+      "stage": 1,
+      "observed_us": 5808609368253,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 110705368253
+    },
+    {
+      "schedule": "Archived Schedule 23",
+      "stage": 2,
+      "observed_us": 10806792647473,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 460855647473
+    },
+    {
+      "schedule": "Archived Schedule 23",
+      "stage": 3,
+      "observed_us": 16062295069146,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 1360737069146
+    },
+    {
+      "schedule": "Archived Schedule 23",
+      "stage": 4,
+      "observed_us": 21008360535779,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 1908983535779
+    },
+    {
+      "schedule": "Archived Schedule 23",
+      "stage": 5,
+      "observed_us": 24714800730683,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 2403328730683
+    },
+    {
+      "schedule": "Archived Schedule 23",
+      "stage": 6,
+      "observed_us": 28332157517867,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 3221792517867
+    },
+    {
+      "schedule": "Archived Schedule 23",
+      "stage": 7,
+      "observed_us": 32901110808829,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 3434068808829
+    },
+    {
+      "schedule": "Archived Schedule 23",
+      "stage": 8,
+      "observed_us": 36689075168614,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 4045922168614
+    },
+    {
+      "schedule": "Archived Schedule 24",
+      "stage": 1,
+      "observed_us": 5738283580703,
+      "lower_bound_us": 5697904000000,
+      "margin_us": 40379580703
+    },
+    {
+      "schedule": "Archived Schedule 24",
+      "stage": 2,
+      "observed_us": 11190013376696,
+      "lower_bound_us": 10345937000000,
+      "margin_us": 844076376696
+    },
+    {
+      "schedule": "Archived Schedule 24",
+      "stage": 3,
+      "observed_us": 17455195120059,
+      "lower_bound_us": 14701558000000,
+      "margin_us": 2753637120059
+    },
+    {
+      "schedule": "Archived Schedule 24",
+      "stage": 4,
+      "observed_us": 22965561463859,
+      "lower_bound_us": 19099377000000,
+      "margin_us": 3866184463859
+    },
+    {
+      "schedule": "Archived Schedule 24",
+      "stage": 5,
+      "observed_us": 27534770959903,
+      "lower_bound_us": 22311472000000,
+      "margin_us": 5223298959903
+    },
+    {
+      "schedule": "Archived Schedule 24",
+      "stage": 6,
+      "observed_us": 32751867972201,
+      "lower_bound_us": 25110365000000,
+      "margin_us": 7641502972201
+    },
+    {
+      "schedule": "Archived Schedule 24",
+      "stage": 7,
+      "observed_us": 37307401403896,
+      "lower_bound_us": 29467042000000,
+      "margin_us": 7840359403896
+    },
+    {
+      "schedule": "Archived Schedule 24",
+      "stage": 8,
+      "observed_us": 41608360464281,
+      "lower_bound_us": 32643153000000,
+      "margin_us": 8965207464281
+    }
+  ],
+  "archived_schedules": 24,
+  "checked_schedule_node_pairs": 203,
+  "archived_reference_violations": 0
+}

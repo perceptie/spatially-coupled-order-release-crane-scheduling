@@ -1,0 +1,327 @@
+{
+  "schema": "cyrcs-panel-e-summary/1.0",
+  "all_requested_matrix_runs_completed": true,
+  "all_milp_incumbents_passed": false,
+  "counts": {
+    "exact": {
+      "pools": 12,
+      "solves": 24,
+      "audited_solver_incumbents": 15,
+      "rejected_or_absent_solver_incumbents": 9,
+      "source_incumbents_audited": 12,
+      "all_audit_gaps": 0,
+      "reconstruction_attempts": 47,
+      "rejected_reconstruction_attempts": 32,
+      "failure_families_by_run": {
+        "rail_order_separation": 9,
+        "occupancy_overlap": 4
+      }
+    },
+    "scaling": {
+      "pools": 30,
+      "solves": 30,
+      "audited_solver_incumbents": 12,
+      "rejected_or_absent_solver_incumbents": 18,
+      "source_incumbents_audited": 30,
+      "all_audit_gaps": 0,
+      "reconstruction_attempts": 54,
+      "rejected_reconstruction_attempts": 42,
+      "failure_families_by_run": {
+        "rail_order_separation": 18,
+        "occupancy_overlap": 1
+      }
+    },
+    "probe": {
+      "pools": 2,
+      "solves": 2,
+      "audited_solver_incumbents": 1,
+      "rejected_or_absent_solver_incumbents": 1,
+      "source_incumbents_audited": 2,
+      "all_audit_gaps": 0,
+      "reconstruction_attempts": 2,
+      "rejected_reconstruction_attempts": 1,
+      "failure_families_by_run": {
+        "rail_order_separation": 1
+      }
+    },
+    "multi": {
+      "pools": 5,
+      "solves": 5,
+      "audited_solver_incumbents": 3,
+      "rejected_or_absent_solver_incumbents": 2,
+      "source_incumbents_audited": 5,
+      "all_audit_gaps": 0,
+      "reconstruction_attempts": 13,
+      "rejected_reconstruction_attempts": 10,
+      "failure_families_by_run": {
+        "rail_order_separation": 2
+      }
+    }
+  },
+  "witness_rows": 12437,
+  "witness_violations": 0,
+  "exact_pool_best_audited": [
+    {
+      "pool": "Pool 1",
+      "physical_lb0_us": 4410757000000,
+      "best_audited_ub0_us": 4410757000000,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        4410757000000,
+        7889000000,
+        22190000000,
+        7889000000
+      ],
+      "best_source": "restricted"
+    },
+    {
+      "pool": "Pool 2",
+      "physical_lb0_us": 4410757000000,
+      "best_audited_ub0_us": 4410757000000,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        4410757000000,
+        8071386275,
+        30449386275,
+        8071386275
+      ],
+      "best_source": "restricted"
+    },
+    {
+      "pool": "Pool 3",
+      "physical_lb0_us": 4410757000000,
+      "best_audited_ub0_us": 4410757000000,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        4410757000000,
+        9403000000,
+        40000477325,
+        9403000000
+      ],
+      "best_source": "restricted"
+    },
+    {
+      "pool": "Pool 4",
+      "physical_lb0_us": 10159727469363,
+      "best_audited_ub0_us": 10159727469363,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        10159727469363,
+        5871279373063,
+        23380067497302,
+        5871279373063
+      ],
+      "best_source": "full_motion"
+    },
+    {
+      "pool": "Pool 5",
+      "physical_lb0_us": 15501626828177,
+      "best_audited_ub0_us": 15501626828177,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        15501626828177,
+        11169646299857,
+        44652909784388,
+        11169646299857
+      ],
+      "best_source": "full_motion"
+    },
+    {
+      "pool": "Pool 6",
+      "physical_lb0_us": 21228769844895,
+      "best_audited_ub0_us": 21228771530717,
+      "absolute_gap_us": 1685822,
+      "primary_optimal_certified": false,
+      "best_audited_cost_us": [
+        21228771530717,
+        16899824900472,
+        67587099684728,
+        16899824900472
+      ],
+      "best_source": "restricted"
+    },
+    {
+      "pool": "Pool 7",
+      "physical_lb0_us": 21228769844895,
+      "best_audited_ub0_us": 21228771530717,
+      "absolute_gap_us": 1685822,
+      "primary_optimal_certified": false,
+      "best_audited_cost_us": [
+        21228771530717,
+        16915275530717,
+        84506370405095,
+        16915275530717
+      ],
+      "best_source": "restricted"
+    },
+    {
+      "pool": "Pool 8",
+      "physical_lb0_us": 25159155134439,
+      "best_audited_ub0_us": 25159155134439,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        25159155134439,
+        22042753134439,
+        88079528537756,
+        22042753134439
+      ],
+      "best_source": "full_motion"
+    },
+    {
+      "pool": "Pool 9",
+      "physical_lb0_us": 28707855116178,
+      "best_audited_ub0_us": 28707855116178,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        28707855116178,
+        26171223116178,
+        104669664464712,
+        26171223116178
+      ],
+      "best_source": "restricted"
+    },
+    {
+      "pool": "Pool 10",
+      "physical_lb0_us": 33313889107181,
+      "best_audited_ub0_us": 33313889107181,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        33313889107181,
+        29426090778712,
+        117695776517768,
+        29426090778712
+      ],
+      "best_source": "full_motion"
+    },
+    {
+      "pool": "Pool 11",
+      "physical_lb0_us": 33313889107181,
+      "best_audited_ub0_us": 33313889107181,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        33313889107181,
+        29435902246352,
+        147139497289220,
+        29435902246352
+      ],
+      "best_source": "restricted"
+    },
+    {
+      "pool": "Pool 12",
+      "physical_lb0_us": 37362270471482,
+      "best_audited_ub0_us": 37362270471482,
+      "absolute_gap_us": 0,
+      "primary_optimal_certified": true,
+      "best_audited_cost_us": [
+        37362270471482,
+        34212478471482,
+        136829490885928,
+        34212478471482
+      ],
+      "best_source": "restricted"
+    }
+  ],
+  "M_ranges": {
+    "occupancy_spatial.m": {
+      "unit": "m",
+      "count": 1455,
+      "minimum": 15.253,
+      "maximum": 977.8800000000001
+    },
+    "calendar.s": {
+      "unit": "s",
+      "count": 198,
+      "minimum": 851982.0,
+      "maximum": 7084800.0
+    },
+    "crane_sequence_and_empty_travel.s": {
+      "unit": "s",
+      "count": 2818,
+      "minimum": 0.0,
+      "maximum": 7952909.547645001
+    },
+    "initial_waypoint.s": {
+      "unit": "s",
+      "count": 642,
+      "minimum": 0.0,
+      "maximum": 2486.6973000000003
+    },
+    "rail_hold_or_loaded.m": {
+      "unit": "m",
+      "count": 342,
+      "minimum": 0.0,
+      "maximum": 817.69699
+    },
+    "rail_hold_or_loaded.s": {
+      "unit": "s",
+      "count": 1710,
+      "minimum": 764179.7225,
+      "maximum": 7952829.0
+    },
+    "rail_loaded.m": {
+      "unit": "m",
+      "count": 342,
+      "minimum": 0.0,
+      "maximum": 941.4520000000001
+    },
+    "rail_loaded.s": {
+      "unit": "s",
+      "count": 2394,
+      "minimum": 761697.7101,
+      "maximum": 7951149.014825
+    },
+    "occupancy_temporal.s": {
+      "unit": "s",
+      "count": 15,
+      "minimum": 2352345.0,
+      "maximum": 4704435.0
+    }
+  },
+  "physical_bounds": {
+    "L0": {
+      "microseconds": 16511400000000,
+      "exact_days": "9173/48"
+    },
+    "L1": {
+      "microseconds": 18681000000000,
+      "exact_days": "31135/144"
+    },
+    "L2": {
+      "microseconds": 19561816050967,
+      "exact_days": "19561816050967/86400000000"
+    },
+    "L3": {
+      "microseconds": 31773600000000,
+      "exact_days": "1471/4"
+    },
+    "L4": {
+      "microseconds": 32396400000000,
+      "exact_days": "8999/24"
+    },
+    "L5": {
+      "microseconds": 32409767000000,
+      "exact_days": "32409767/86400"
+    },
+    "L6": {
+      "microseconds": 32643153000000,
+      "exact_days": "3627017/9600"
+    }
+  },
+  "h_min_us": 0,
+  "zero_duration_lifts": 161,
+  "limits": [
+    "Auxiliary rail formulation and reconstruction still reject some solver candidates.",
+    "Solver duals remain diagnostic; physical optimality uses independent integer bounds.",
+    "Numerical row tests use 1e-5 model units; physical audits retain exact integer rules.",
+    "Restricted-preposition scaling/probe diagnostics were deliberately interrupted; full-motion matrices completed."
+  ]
+}
