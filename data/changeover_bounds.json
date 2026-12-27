@@ -1,0 +1,6170 @@
+{
+ "example": {
+  "batch": 2,
+  "policy": "CSCO+",
+  "count": 8,
+  "dwell": 864000000000,
+  "delta_min": 4210295000000,
+  "delta_max": 4355643000000,
+  "area_m2": 10906.45
+ },
+ "schema": "changeover-screen/1",
+ "time_unit": "microseconds",
+ "capacity_m2": 65359.69,
+ "maximum_path_by_configuration": [
+  4355643000000,
+  4355643000000,
+  4354619000000,
+  4354863000000,
+  3176093000000,
+  2798893000000,
+  4355683000000,
+  3176111000000
+ ],
+ "long_paths": {
+  "B2_d50_13": {
+   "batch": 2,
+   "service_us": 28800000000,
+   "loaded_min_us": 223000000,
+   "tail_us": 345600000000,
+   "delta_us": 374623000000
+  },
+  "B2_d50_17": {
+   "batch": 2,
+   "service_us": 36000000000,
+   "loaded_min_us": 111000000,
+   "tail_us": 345600000000,
+   "delta_us": 381711000000
+  },
+  "B2_d50_3": {
+   "batch": 2,
+   "service_us": 36000000000,
+   "loaded_min_us": 217000000,
+   "tail_us": 345600000000,
+   "delta_us": 381817000000
+  },
+  "B2_d50_9": {
+   "batch": 2,
+   "service_us": 28800000000,
+   "loaded_min_us": 117000000,
+   "tail_us": 345600000000,
+   "delta_us": 374517000000
+  },
+  "B3_d50_10": {
+   "batch": 3,
+   "service_us": 28800000000,
+   "loaded_min_us": 223000000,
+   "tail_us": 345600000000,
+   "delta_us": 374623000000
+  },
+  "B3_d50_11": {
+   "batch": 3,
+   "service_us": 36000000000,
+   "loaded_min_us": 217000000,
+   "tail_us": 345600000000,
+   "delta_us": 381817000000
+  },
+  "B3_d50_2": {
+   "batch": 3,
+   "service_us": 28800000000,
+   "loaded_min_us": 117000000,
+   "tail_us": 345600000000,
+   "delta_us": 374517000000
+  },
+  "B3_d50_6": {
+   "batch": 3,
+   "service_us": 36000000000,
+   "loaded_min_us": 111000000,
+   "tail_us": 345600000000,
+   "delta_us": 381711000000
+  },
+  "B4_d50_15": {
+   "batch": 4,
+   "service_us": 28800000000,
+   "loaded_min_us": 117000000,
+   "tail_us": 345600000000,
+   "delta_us": 374517000000
+  },
+  "B4_d50_8": {
+   "batch": 4,
+   "service_us": 36000000000,
+   "loaded_min_us": 111000000,
+   "tail_us": 345600000000,
+   "delta_us": 381711000000
+  },
+  "B5_d50_1": {
+   "batch": 5,
+   "service_us": 28800000000,
+   "loaded_min_us": 117000000,
+   "tail_us": 345600000000,
+   "delta_us": 374517000000
+  },
+  "B5_d50_14": {
+   "batch": 5,
+   "service_us": 28800000000,
+   "loaded_min_us": 223000000,
+   "tail_us": 345600000000,
+   "delta_us": 374623000000
+  },
+  "B5_d50_16": {
+   "batch": 5,
+   "service_us": 36000000000,
+   "loaded_min_us": 111000000,
+   "tail_us": 345600000000,
+   "delta_us": 381711000000
+  },
+  "B5_d50_5": {
+   "batch": 5,
+   "service_us": 36000000000,
+   "loaded_min_us": 217000000,
+   "tail_us": 345600000000,
+   "delta_us": 381817000000
+  },
+  "B6_d60_18": {
+   "batch": 6,
+   "service_us": 25200000000,
+   "loaded_min_us": 213000000,
+   "tail_us": 345867000000,
+   "delta_us": 371280000000
+  },
+  "B7_d60_7": {
+   "batch": 7,
+   "service_us": 25200000000,
+   "loaded_min_us": 213000000,
+   "tail_us": 345867000000,
+   "delta_us": 371280000000
+  },
+  "B8_d50_12": {
+   "batch": 8,
+   "service_us": 28800000000,
+   "loaded_min_us": 227000000,
+   "tail_us": 345600000000,
+   "delta_us": 374627000000
+  },
+  "B8_d50_4": {
+   "batch": 8,
+   "service_us": 36000000000,
+   "loaded_min_us": 221000000,
+   "tail_us": 345600000000,
+   "delta_us": 381821000000
+  }
+ },
+ "records": [
+  {
+   "policy": "CSCO",
+   "seed": 17,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2138348000000,
+     "lower_long": 2512865000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 635342000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3406810840408,
+     "lower_long": 3787990840408,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3477149000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3899628067969,
+     "lower_long": 4275838067969,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2982607000000,
+     "area_m2": 13718.09
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1382400000000,
+     "lower_long": 1619710361661,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4612403000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3557159424204,
+     "lower_dwell": 3185879424204,
+     "lower_long": 3557159424204,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5492091000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4636560638504,
+     "lower_dwell": 4265280638504,
+     "lower_long": 4636560638504,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2794697000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3361857636782,
+     "lower_dwell": 2709583032757,
+     "lower_long": 3084210032757,
+     "forced": 9,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 2885006000000,
+     "area_m2": 7723.31
+    }
+   ]
+  },
+  {
+   "policy": "CSCO",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2233332000000,
+     "lower_long": 2607955000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 825654000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 2944846900571,
+     "lower_long": 3206090900571,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4456604000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4408347720785,
+     "lower_dwell": 4014479720785,
+     "lower_long": 4396190720785,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1644206000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1382400000000,
+     "lower_long": 1741784547995,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6429707000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3827062377068,
+     "lower_dwell": 3455782377068,
+     "lower_long": 3827062377068,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3575808000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4532294049615,
+     "lower_dwell": 4161014049615,
+     "lower_long": 4532294049615,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3686378000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3401095356816,
+     "lower_dwell": 3019274356816,
+     "lower_long": 3401095356816,
+     "forced": 10,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 4253912000000,
+     "area_m2": 8726.65
+    }
+   ]
+  },
+  {
+   "policy": "CSCO",
+   "seed": 73,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2140354000000,
+     "lower_long": 2514977000000,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 449107000000,
+     "area_m2": 5468.75
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3340450640482,
+     "lower_long": 3714967640482,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3164914000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 2591939777664,
+     "lower_long": 2966456777664,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2697566000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1684602645897,
+     "lower_long": 2059225645897,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 5700899000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3888298279649,
+     "lower_dwell": 3517018279649,
+     "lower_long": 3888298279649,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3140373000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4650764760433,
+     "lower_dwell": 4279484760433,
+     "lower_long": 4650764760433,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2872124000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3196525988479,
+     "lower_dwell": 2453213654823,
+     "lower_long": 2827840654823,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 4792641000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO",
+   "seed": 101,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2156640000000,
+     "lower_long": 2531263000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1371758000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3160839372910,
+     "lower_long": 3542550372910,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3406631000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3819838838224,
+     "lower_long": 4201549838224,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2370766000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2266083152974,
+     "lower_long": 2640706152974,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 5438715000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3942352771295,
+     "lower_dwell": 3571072771295,
+     "lower_long": 3942352771295,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2753847000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3858878809468,
+     "lower_long": 4230158809468,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4222473000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3473967086054,
+     "lower_dwell": 3099340086054,
+     "lower_long": 3473967086054,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 4818260000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO",
+   "seed": 202,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2129261000000,
+     "lower_long": 2503778000000,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 96935000000,
+     "area_m2": 5468.75
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3597645116526,
+     "lower_long": 3977905116526,
+     "forced": 5,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2784422000000,
+     "area_m2": 5537.11
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3676640404339,
+     "lower_long": 4058351404339,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2329878000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1390343779481,
+     "lower_long": 1772054779481,
+     "forced": 6,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 2575651000000,
+     "area_m2": 5432.69
+    },
+    {
+     "b": 6,
+     "lower": 3537092637835,
+     "lower_dwell": 3165812637835,
+     "lower_long": 3537092637835,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5815155000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4496867274245,
+     "lower_dwell": 4125587274245,
+     "lower_long": 4496867274245,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3964719000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3319793698268,
+     "lower_dwell": 2937972698268,
+     "lower_long": 3319793698268,
+     "forced": 10,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 3726742000000,
+     "area_m2": 8726.65
+    }
+   ]
+  },
+  {
+   "policy": "CSCO",
+   "seed": 303,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2223211000000,
+     "lower_long": 2597834000000,
+     "forced": 6,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 531921000000,
+     "area_m2": 8194.4
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3148557366342,
+     "lower_long": 3523074366342,
+     "forced": 6,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3001805000000,
+     "area_m2": 6907.29
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3708651747337,
+     "lower_long": 4090362747337,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2433974000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1638351716715,
+     "lower_long": 2012868716715,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4204035000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3800516112661,
+     "lower_dwell": 3429236112661,
+     "lower_long": 3800516112661,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3643631000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4501069572601,
+     "lower_dwell": 4129789572601,
+     "lower_long": 4501069572601,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4078504000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3177617696815,
+     "lower_dwell": 2733772682405,
+     "lower_long": 3108399682405,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 5818754000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO",
+   "seed": 404,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2130740024724,
+     "lower_long": 2505363024724,
+     "forced": 6,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 526227000000,
+     "area_m2": 8194.4
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3465440459243,
+     "lower_long": 3839957459243,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4477074000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3826331011794,
+     "lower_long": 4200848011794,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2525406000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1681392834823,
+     "lower_long": 2056015834823,
+     "forced": 6,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 2078857000000,
+     "area_m2": 5432.69
+    },
+    {
+     "b": 6,
+     "lower": 3464132801063,
+     "lower_dwell": 3092852801063,
+     "lower_long": 3464132801063,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 6190595000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4573745401995,
+     "lower_dwell": 4202465401995,
+     "lower_long": 4573745401995,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3438802000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3282125002618,
+     "lower_dwell": 2900304002618,
+     "lower_long": 3282125002618,
+     "forced": 9,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 2489267000000,
+     "area_m2": 7723.31
+    }
+   ]
+  },
+  {
+   "policy": "CSCO",
+   "seed": 505,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2144710000000,
+     "lower_long": 2519333000000,
+     "forced": 6,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 526275000000,
+     "area_m2": 8194.4
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3342572843791,
+     "lower_long": 3724283843791,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3717877000000,
+     "area_m2": 8918.85
+    },
+    {
+     "b": 4,
+     "lower": 4506110353876,
+     "lower_dwell": 4059711353876,
+     "lower_long": 4434228353876,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2399574000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2051068659390,
+     "lower_long": 2425691659390,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4656731000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3825433819481,
+     "lower_dwell": 3454153819481,
+     "lower_long": 3825433819481,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3593658000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4455831902499,
+     "lower_dwell": 4084551902499,
+     "lower_long": 4455831902499,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4163057000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3405383873353,
+     "lower_dwell": 3023562873353,
+     "lower_long": 3405383873353,
+     "forced": 10,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 4077852000000,
+     "area_m2": 8726.65
+    }
+   ]
+  },
+  {
+   "policy": "CSCO+",
+   "seed": 17,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1686775008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1859190000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3265538309700,
+     "lower_long": 2837210737451,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4560734000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4446027479776,
+     "lower_dwell": 4016246479776,
+     "lower_long": 4390763479776,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2517926000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1641600000000,
+     "lower_long": 1717264765785,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7377363000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3667767612472,
+     "lower_dwell": 3296487612472,
+     "lower_long": 3667767612472,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4752315000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4599562161205,
+     "lower_dwell": 4228282161205,
+     "lower_long": 4599562161205,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3245154000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3219076029988,
+     "lower_dwell": 2843335029988,
+     "lower_long": 3219076029988,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 6916809000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO+",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1728416008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1838534000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3423922838615,
+     "lower_long": 2729813000000,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 5240964000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4580683478354,
+     "lower_dwell": 4120153478354,
+     "lower_long": 4501864478354,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2016398000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1641110641674,
+     "lower_long": 2022821641674,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6052987000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3571468712924,
+     "lower_dwell": 3200188712924,
+     "lower_long": 3571468712924,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5540819000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4638394566027,
+     "lower_dwell": 4267114566027,
+     "lower_long": 4638394566027,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3150766000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3438142027865,
+     "lower_dwell": 3057221027865,
+     "lower_long": 3438142027865,
+     "forced": 14,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 6361664000000,
+     "area_m2": 13182.28
+    }
+   ]
+  },
+  {
+   "policy": "CSCO+",
+   "seed": 73,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1706657008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1961966000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3425637316281,
+     "lower_long": 2696487316281,
+     "forced": 9,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3922796000000,
+     "area_m2": 10281.68
+    },
+    {
+     "b": 4,
+     "lower": 4728667630822,
+     "lower_dwell": 4081468831784,
+     "lower_long": 4455985831784,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1219614000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1605194910492,
+     "lower_long": 1979817910492,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6143299000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 4596694402237,
+     "lower_dwell": 4225414402237,
+     "lower_long": 4596694402237,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 952116000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3562726462781,
+     "lower_long": 3934006462781,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4386805000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3217210426675,
+     "lower_dwell": 2842583426675,
+     "lower_long": 3217210426675,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 9731304000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO+",
+   "seed": 101,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1692789008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1030134000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4442838619589,
+     "lower_dwell": 3596049520389,
+     "lower_long": 2745994023905,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4939894000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4453915250021,
+     "lower_dwell": 4003386210186,
+     "lower_long": 4384291210186,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2001590000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1518955980645,
+     "lower_long": 1845962980645,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7122579000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3732133072891,
+     "lower_dwell": 3360853072891,
+     "lower_long": 3732133072891,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4105163000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3970314627912,
+     "lower_long": 4341594627912,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4473787000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3319025182278,
+     "lower_dwell": 2937204182278,
+     "lower_long": 3319025182278,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 8100969000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO+",
+   "seed": 202,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1704749008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 802870000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3231980700941,
+     "lower_long": 2690958000000,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 5680714000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3847266578987,
+     "lower_long": 4228977578987,
+     "forced": 14,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 3932369000000,
+     "area_m2": 18622.64
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1551507092783,
+     "lower_long": 1803439054394,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7077827000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3890216108404,
+     "lower_dwell": 3518936108404,
+     "lower_long": 3890216108404,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3132554000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4477992277174,
+     "lower_dwell": 4106712277174,
+     "lower_long": 4477992277174,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3890260000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3220412622568,
+     "lower_dwell": 2838591622568,
+     "lower_long": 3220412622568,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 10558434000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO+",
+   "seed": 303,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1731975008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1760454000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3267674239761,
+     "lower_long": 3309555142102,
+     "forced": 9,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3914021000000,
+     "area_m2": 10281.68
+    },
+    {
+     "b": 4,
+     "lower": 4403043641364,
+     "lower_dwell": 3976386641364,
+     "lower_long": 4358097641364,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2444502000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1519114641364,
+     "lower_long": 1900931641364,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7186283000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3952856156028,
+     "lower_dwell": 3581576156028,
+     "lower_long": 3952856156028,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2696699000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3852789434249,
+     "lower_long": 4224069434249,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4299123000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3747023429481,
+     "lower_dwell": 3372396429481,
+     "lower_long": 3747023429481,
+     "forced": 5,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 1064478000000,
+     "area_m2": 5314.38
+    }
+   ]
+  },
+  {
+   "policy": "CSCO+",
+   "seed": 404,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1695353008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1277830000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3171489668581,
+     "lower_long": 3546112668581,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 5464564000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4364038509157,
+     "lower_dwell": 3982327509157,
+     "lower_long": 4364038509157,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3118237000000,
+     "area_m2": 13718.09
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2095896457179,
+     "lower_long": 2470519457179,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6676395000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3960631637953,
+     "lower_dwell": 3589351637953,
+     "lower_long": 3960631637953,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2661888000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3731686884318,
+     "lower_long": 4102966884318,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4527512000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3297366091922,
+     "lower_dwell": 2915545091922,
+     "lower_long": 3297366091922,
+     "forced": 9,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 2684945000000,
+     "area_m2": 7723.31
+    }
+   ]
+  },
+  {
+   "policy": "CSCO+",
+   "seed": 505,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1730028008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1455862000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4468545691538,
+     "lower_dwell": 3587065188126,
+     "lower_long": 3039042288433,
+     "forced": 9,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3834380000000,
+     "area_m2": 10281.68
+    },
+    {
+     "b": 4,
+     "lower": 4414331308486,
+     "lower_dwell": 3996110308486,
+     "lower_long": 4370627308486,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2545974000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1626407779622,
+     "lower_long": 2001030779622,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6945291000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3843064545094,
+     "lower_dwell": 3471784545094,
+     "lower_long": 3843064545094,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3465621000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3831381127692,
+     "lower_long": 4202661127692,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4296393000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2482997333148,
+     "lower_long": 2861162333148,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 8539749000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO++",
+   "seed": 17,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1682038008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 730038000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4408309625272,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2629054650641,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3087690000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4743300404499,
+     "lower_dwell": 2598937587700,
+     "lower_long": 2973454587700,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2231902000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1563732419571,
+     "lower_long": 1938355419571,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7220739000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3439564782105,
+     "lower_dwell": 2137603097263,
+     "lower_long": 2508883097263,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5721003000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4413124152206,
+     "lower_dwell": 2918836085085,
+     "lower_long": 3290116085085,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3927199000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2304459458181,
+     "lower_long": 2685204458181,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 9780624000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO++",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1743109008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1319998000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4406194387698,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2786455086992,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4644644000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4808002532596,
+     "lower_dwell": 2763385163533,
+     "lower_long": 3137902163533,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1439846000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1641600000000,
+     "lower_long": 1944609200419,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6198403000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3398037002375,
+     "lower_dwell": 1875547791693,
+     "lower_long": 2246827791693,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5371587000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 2802321327188,
+     "lower_long": 3173601327188,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4260700000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2299396479467,
+     "lower_long": 2674023479467,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 9215754000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO++",
+   "seed": 73,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1675102008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1639686000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4368129000000,
+     "lower_dwell": 3411391772887,
+     "lower_long": 3015284000000,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 5444684000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4688408457056,
+     "lower_dwell": 2617139457056,
+     "lower_long": 2997527811365,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1828142000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1733042504178,
+     "lower_long": 2114753504178,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6873211000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3388603161342,
+     "lower_dwell": 1917084932374,
+     "lower_long": 2288364932374,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5191035000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4386516396123,
+     "lower_dwell": 2855677890658,
+     "lower_long": 3226957890658,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4434188000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2481943732680,
+     "lower_long": 2856570732680,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 9858039000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO++",
+   "seed": 101,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1691024008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2858654000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4646892063766,
+     "lower_dwell": 3888000000000,
+     "lower_long": 3188054997812,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2041994000000,
+     "area_m2": 4244.75
+    },
+    {
+     "b": 4,
+     "lower": 4806581734747,
+     "lower_dwell": 2816557574422,
+     "lower_long": 3198268574422,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1225598000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1509086949259,
+     "lower_long": 1890903949259,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7271923000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3308784732391,
+     "lower_dwell": 1990586604663,
+     "lower_long": 2361866604663,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5367387000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4592743067954,
+     "lower_dwell": 3157068904565,
+     "lower_long": 3528348904565,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3020951000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3205527951177,
+     "lower_dwell": 2704325772003,
+     "lower_long": 3078952772003,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 7278144000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO++",
+   "seed": 202,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1720620008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2083046000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4526553482533,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2911323482533,
+     "forced": 5,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2851507000000,
+     "area_m2": 5537.11
+    },
+    {
+     "b": 4,
+     "lower": 4684567847508,
+     "lower_dwell": 2429731707539,
+     "lower_long": 2804248707539,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2446350000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1684352951238,
+     "lower_long": 2066169951238,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7040907000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3431639590299,
+     "lower_dwell": 1921931116704,
+     "lower_long": 2293211116704,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4956595000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4442364871008,
+     "lower_dwell": 2850107206457,
+     "lower_long": 3221387206457,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4126615000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2442817817121,
+     "lower_long": 2824638817121,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 9958074000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO++",
+   "seed": 404,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1699433008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1805190000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3833660592932,
+     "lower_long": 2644184629236,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 5657084000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 2261739492561,
+     "lower_long": 2643450492561,
+     "forced": 14,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 4189843000000,
+     "area_m2": 18622.64
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1686676263833,
+     "lower_long": 2061299263833,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6738307000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3280102915820,
+     "lower_dwell": 1940890783271,
+     "lower_long": 2312170783271,
+     "forced": 9,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 6682367000000,
+     "area_m2": 8378.15
+    },
+    {
+     "b": 7,
+     "lower": 4511906457932,
+     "lower_dwell": 3133386264045,
+     "lower_long": 3504666264045,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3308791000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2517292054856,
+     "lower_long": 2891919054856,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 8360664000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO++",
+   "seed": 505,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1698114008016,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2075278000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4534893080567,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2823559080567,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 5000084000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4800571292405,
+     "lower_dwell": 2962021765512,
+     "lower_long": 3343673765512,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1341326000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1696501320339,
+     "lower_long": 2078318320339,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 5880699000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3766795000000,
+     "lower_dwell": 1763312225640,
+     "lower_long": 2134592225640,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2841298000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 2112413554007,
+     "lower_long": 2483693554007,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3784994000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2268493302421,
+     "lower_long": 2643120302421,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 8617569000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_CAP50",
+   "seed": 17,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2338454693207,
+     "lower_long": 2713077000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3566162960270,
+     "lower_long": 3940785960270,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1930526000000,
+     "area_m2": 4244.75
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3916640859779,
+     "lower_long": 4298351859779,
+     "forced": 12,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3442979000000,
+     "area_m2": 16518.3
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2087245951796,
+     "lower_long": 2461762951796,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4857419000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3977331947326,
+     "lower_dwell": 3606051947326,
+     "lower_long": 3977331947326,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2477599000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4459030260762,
+     "lower_dwell": 4087750260762,
+     "lower_long": 4459030260762,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4286712000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3703498750156,
+     "lower_dwell": 3328871750156,
+     "lower_long": 3703498750156,
+     "forced": 9,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 2271440000000,
+     "area_m2": 7723.31
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_CAP50",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2332207000000,
+     "lower_long": 2706830000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3557470000000,
+     "lower_long": 3938784000000,
+     "forced": 5,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2690942000000,
+     "area_m2": 5537.11
+    },
+    {
+     "b": 4,
+     "lower": 4359024098278,
+     "lower_dwell": 3782838480975,
+     "lower_long": 4164289892785,
+     "forced": 12,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3439127000000,
+     "area_m2": 16518.3
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2108770348297,
+     "lower_long": 2483393348297,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4225883000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3691331314868,
+     "lower_dwell": 3320051314868,
+     "lower_long": 3691331314868,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4143859000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4671865605894,
+     "lower_dwell": 4300585605894,
+     "lower_long": 4671865605894,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2817251000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3254701146107,
+     "lower_dwell": 2845106534803,
+     "lower_long": 3219733534803,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 4403890000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_CAP50",
+   "seed": 73,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2346645000000,
+     "lower_long": 2721268000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3399609755643,
+     "lower_long": 3774232755643,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4383614000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4422033093674,
+     "lower_dwell": 4044752093674,
+     "lower_long": 4419269093674,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2708302000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2163683190686,
+     "lower_long": 2538306190686,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 5377563000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3895057179645,
+     "lower_dwell": 3523777179645,
+     "lower_long": 3895057179645,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2814453000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4693707855300,
+     "lower_dwell": 4322427855300,
+     "lower_long": 4693707855300,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2592936000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3240444948143,
+     "lower_dwell": 2865817948143,
+     "lower_long": 3240444948143,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 5308200000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_CAP50",
+   "seed": 101,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2583692502142,
+     "lower_long": 2958315502142,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3446405464771,
+     "lower_long": 3820922464771,
+     "forced": 5,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2874957000000,
+     "area_m2": 5537.11
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3818789291596,
+     "lower_long": 4193306291596,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3141087000000,
+     "area_m2": 13718.09
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2037379802000,
+     "lower_long": 2411896802000,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4582139000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 4695936328369,
+     "lower_dwell": 4324656328369,
+     "lower_long": 4695936328369,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 853202000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3338461525375,
+     "lower_long": 3709741525375,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4135603000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3598941801735,
+     "lower_dwell": 3224314801735,
+     "lower_long": 3598941801735,
+     "forced": 10,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 4144592000000,
+     "area_m2": 8726.65
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_CAP50",
+   "seed": 202,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2346658000000,
+     "lower_long": 2721281000000,
+     "forced": 2,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 29774000000,
+     "area_m2": 2740.36
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3480904824899,
+     "lower_long": 3855421824899,
+     "forced": 5,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2465182000000,
+     "area_m2": 5537.11
+    },
+    {
+     "b": 4,
+     "lower": 4411819804694,
+     "lower_dwell": 4037302804694,
+     "lower_long": 4411819804694,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3098487000000,
+     "area_m2": 13718.09
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2091069195451,
+     "lower_long": 2472780195451,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4917243000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3946911261957,
+     "lower_dwell": 3575631261957,
+     "lower_long": 3946911261957,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2700619000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4475426836373,
+     "lower_dwell": 4104146836373,
+     "lower_long": 4475426836373,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3850696000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3746534101776,
+     "lower_dwell": 3368421845558,
+     "lower_long": 3746534101776,
+     "forced": 9,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 2838692000000,
+     "area_m2": 7723.31
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_CAP50",
+   "seed": 303,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2853437000000,
+     "lower_long": 3228060000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3456602541226,
+     "lower_long": 3831119541226,
+     "forced": 5,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2573602000000,
+     "area_m2": 5537.11
+    },
+    {
+     "b": 4,
+     "lower": 4447674006274,
+     "lower_dwell": 4065963006274,
+     "lower_long": 4447674006274,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2594526000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1887442573673,
+     "lower_long": 2262065573673,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4360827000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 4217386092166,
+     "lower_dwell": 3846106092166,
+     "lower_long": 4217386092166,
+     "forced": 2,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 1375413000000,
+     "area_m2": 2079.64
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3889044746257,
+     "lower_long": 4260324746257,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4089270000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3187657244322,
+     "lower_dwell": 2806514244322,
+     "lower_long": 3187657244322,
+     "forced": 14,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 6284244000000,
+     "area_m2": 13182.28
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_CAP50",
+   "seed": 404,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2366231000000,
+     "lower_long": 2740854000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3334234467339,
+     "lower_long": 3715945467339,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2404942000000,
+     "area_m2": 4244.75
+    },
+    {
+     "b": 4,
+     "lower": 4441158666170,
+     "lower_dwell": 4030790666170,
+     "lower_long": 4412501666170,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2654246000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2085351227384,
+     "lower_long": 2459974227384,
+     "forced": 6,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 2524237000000,
+     "area_m2": 5432.69
+    },
+    {
+     "b": 6,
+     "lower": 4018215060007,
+     "lower_dwell": 3646935060007,
+     "lower_long": 4018215060007,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2253060000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4460839363600,
+     "lower_dwell": 4089559363600,
+     "lower_long": 4460839363600,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3991074000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3290132262534,
+     "lower_dwell": 2908470262534,
+     "lower_long": 3290132262534,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 4737608000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_CAP50",
+   "seed": 505,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2319393000000,
+     "lower_long": 2694016000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3638456044941,
+     "lower_long": 4013079044941,
+     "forced": 5,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2531577000000,
+     "area_m2": 5537.11
+    },
+    {
+     "b": 4,
+     "lower": 4424391426415,
+     "lower_dwell": 4018782276689,
+     "lower_long": 4400493276689,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2122326000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1946355091699,
+     "lower_long": 2320978091699,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 4972859000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 4472506707265,
+     "lower_dwell": 4101226707265,
+     "lower_long": 4472506707265,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 1076307000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3798260812262,
+     "lower_long": 4169540812262,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3520429000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3386154889977,
+     "lower_dwell": 3011527889977,
+     "lower_long": 3386154889977,
+     "forced": 10,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 3361732000000,
+     "area_m2": 8726.65
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2319851020367,
+     "lower_long": 2694474020367,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1125702000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3703364318046,
+     "lower_long": 4077881318046,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3182253000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4506274242469,
+     "lower_dwell": 3994936217323,
+     "lower_long": 4369453217323,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2256622000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1385631838270,
+     "lower_long": 1767448838270,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6574587000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3650360893160,
+     "lower_dwell": 3279080893160,
+     "lower_long": 3650360893160,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4888499000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4561818184928,
+     "lower_dwell": 4190538184928,
+     "lower_long": 4561818184928,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3591500000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3313828245275,
+     "lower_dwell": 2939201245275,
+     "lower_long": 3313828245275,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 5294956000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB",
+   "seed": 73,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2322540000000,
+     "lower_long": 2697163000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2190414000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3445573000000,
+     "lower_long": 3820090000000,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1637838000000,
+     "area_m2": 4244.75
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3618442561475,
+     "lower_long": 3992959561475,
+     "forced": 12,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3308927000000,
+     "area_m2": 16518.3
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1748537008503,
+     "lower_long": 2123160008503,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 3709659000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3634504115612,
+     "lower_dwell": 3263224115612,
+     "lower_long": 3634504115612,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5077803000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3922584746726,
+     "lower_long": 4293864746726,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4412019000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3677862994464,
+     "lower_dwell": 3299099994464,
+     "lower_long": 3677862994464,
+     "forced": 10,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 3821272000000,
+     "area_m2": 8726.65
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB+",
+   "seed": 17,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1773457350402,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1768718000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4392628642110,
+     "lower_dwell": 3505389071308,
+     "lower_long": 2648056261949,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3401983000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4357311970000,
+     "lower_dwell": 3982794970000,
+     "lower_long": 4357311970000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2942622000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1477962440789,
+     "lower_long": 1821566415216,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6454203000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3850738190240,
+     "lower_dwell": 3479458190240,
+     "lower_long": 3850738190240,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2184663000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4658935850666,
+     "lower_dwell": 4287655850666,
+     "lower_long": 4658935850666,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3002933000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3527330943730,
+     "lower_dwell": 3149425017681,
+     "lower_long": 3527330943730,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 7094499000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB+",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2094264000000,
+     "lower_long": 2468781000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1923942000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3515027281627,
+     "lower_long": 2558438075089,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 5167404000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4500039127076,
+     "lower_dwell": 4125522127076,
+     "lower_long": 4500039127076,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2475414000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1573185252678,
+     "lower_long": 1867810268307,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6794867000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 4218229839619,
+     "lower_dwell": 3846949839619,
+     "lower_long": 4218229839619,
+     "forced": 2,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 1350489000000,
+     "area_m2": 2079.64
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3802570677523,
+     "lower_long": 4173850677523,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4540889000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3497579997619,
+     "lower_dwell": 3115758997619,
+     "lower_long": 3497579997619,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 8351994000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB+",
+   "seed": 73,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1774929350402,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 703998000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3157169366131,
+     "lower_long": 2708060166744,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4292664000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4377791295252,
+     "lower_dwell": 3997139295252,
+     "lower_long": 4377791295252,
+     "forced": 14,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 4352383000000,
+     "area_m2": 18622.64
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1582201864238,
+     "lower_long": 1964018864238,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6755299000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3963353157600,
+     "lower_dwell": 3592073157600,
+     "lower_long": 3963353157600,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2603501000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3930833730163,
+     "lower_long": 4302113730163,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4666049000000,
+     "area_m2": 9757.19
+    },
+    {
+     "b": 8,
+     "lower": 3601617740693,
+     "lower_dwell": 3220171740693,
+     "lower_long": 3601617740693,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 5579966000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB+",
+   "seed": 101,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2127193000000,
+     "lower_long": 2501710000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1068390000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4424650258751,
+     "lower_dwell": 3673533258751,
+     "lower_long": 2807731021570,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 5033584000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4445812565602,
+     "lower_dwell": 4054975565602,
+     "lower_long": 4436686565602,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2417134000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1499231171805,
+     "lower_long": 1825455661897,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6884611000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 4005363876973,
+     "lower_dwell": 3634083876973,
+     "lower_long": 4005363876973,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2271988000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4442755957851,
+     "lower_dwell": 4071475957851,
+     "lower_long": 4442755957851,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4374373000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3541794207084,
+     "lower_dwell": 3159973207084,
+     "lower_long": 3541794207084,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 5713022000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB+",
+   "seed": 202,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2116853000000,
+     "lower_long": 2491370000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1812958000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3512631029024,
+     "lower_long": 2741316266771,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3380374000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3866587846328,
+     "lower_long": 4243277846328,
+     "forced": 12,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3657107000000,
+     "area_m2": 16518.3
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1506142440860,
+     "lower_long": 1887853440860,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6443427000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3625997441590,
+     "lower_dwell": 3254717441590,
+     "lower_long": 3625997441590,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4965603000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4612899638660,
+     "lower_dwell": 4241619638660,
+     "lower_long": 4612899638660,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3271446000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3639019869029,
+     "lower_dwell": 3264392869029,
+     "lower_long": 3639019869029,
+     "forced": 10,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 3834632000000,
+     "area_m2": 8726.65
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB+",
+   "seed": 303,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1726245408677,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2765486000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4396966018276,
+     "lower_dwell": 3825224086586,
+     "lower_long": 4199741086586,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3697461000000,
+     "area_m2": 8918.85
+    },
+    {
+     "b": 4,
+     "lower": 4388214702017,
+     "lower_dwell": 3993535702017,
+     "lower_long": 4375246702017,
+     "forced": 13,
+     "forced_long": 1,
+     "forced_zero": 0,
+     "forced_dwell": 3841222000000,
+     "area_m2": 17304.58
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1529000704927,
+     "lower_long": 1883638456058,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6902955000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3692564942134,
+     "lower_dwell": 3321284942134,
+     "lower_long": 3692564942134,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4529643000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3856530726423,
+     "lower_long": 4227810726423,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4439004000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3336128426906,
+     "lower_dwell": 2961501426906,
+     "lower_long": 3336128426906,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 7507269000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB+",
+   "seed": 404,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1567533000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1450806000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3504565379883,
+     "lower_long": 3879188379883,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4197174000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4397370651720,
+     "lower_dwell": 4022853651720,
+     "lower_long": 4397370651720,
+     "forced": 12,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3557147000000,
+     "area_m2": 16518.3
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1726721828279,
+     "lower_long": 2101344828279,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6683731000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3924243336260,
+     "lower_dwell": 3552963336260,
+     "lower_long": 3924243336260,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2775925000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4410753090950,
+     "lower_dwell": 4039473090950,
+     "lower_long": 4410753090950,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4716697000000,
+     "area_m2": 9757.19
+    },
+    {
+     "b": 8,
+     "lower": 3452351519779,
+     "lower_dwell": 3077724519779,
+     "lower_long": 3452351519779,
+     "forced": 11,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 4701055000000,
+     "area_m2": 10486.16
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB+",
+   "seed": 505,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2122677000000,
+     "lower_long": 2497194000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1237398000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3411555351216,
+     "lower_long": 2943473980062,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4213434000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4477038540965,
+     "lower_dwell": 4003643919806,
+     "lower_long": 4378160919806,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1961606000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1599649849541,
+     "lower_long": 1974166849541,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6622939000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3889800561178,
+     "lower_dwell": 3518520561178,
+     "lower_long": 3889800561178,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3049394000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4514688570869,
+     "lower_dwell": 4143408570869,
+     "lower_long": 4514688570869,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3988722000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3586730045135,
+     "lower_dwell": 3212103045135,
+     "lower_long": 3586730045135,
+     "forced": 8,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 1635376000000,
+     "area_m2": 7250.79
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB++",
+   "seed": 17,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1779302350402,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2210390000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4394663905809,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2761164980258,
+     "forced": 10,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 4411854000000,
+     "area_m2": 11637.7
+    },
+    {
+     "b": 4,
+     "lower": 4436952592701,
+     "lower_dwell": 2524702124431,
+     "lower_long": 2906413124431,
+     "forced": 12,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3743207000000,
+     "area_m2": 16518.3
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1604150347961,
+     "lower_long": 1985861347961,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7299971000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3432387665239,
+     "lower_dwell": 1850395565049,
+     "lower_long": 2221675565049,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 5610939000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4469208800194,
+     "lower_dwell": 3023857492052,
+     "lower_long": 3395137492052,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3425348000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2547838939948,
+     "lower_long": 2922465939948,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 7237839000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB++",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2068667000000,
+     "lower_long": 2443184000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1672014000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4478012821108,
+     "lower_dwell": 3881294821108,
+     "lower_long": 2662532396231,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3029296000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4485847277595,
+     "lower_dwell": 2834373464279,
+     "lower_long": 3208890464279,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2960542000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1624409986281,
+     "lower_long": 2006120986281,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 7499995000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3612612379167,
+     "lower_dwell": 1993121964478,
+     "lower_long": 2364401964478,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3908336000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4482949306717,
+     "lower_dwell": 2956825914280,
+     "lower_long": 3328105914280,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3574392000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2423973626685,
+     "lower_long": 2804095626685,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 9193674000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB++",
+   "seed": 101,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2085847000000,
+     "lower_long": 2460364000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2586174000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4456816031910,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2912855635542,
+     "forced": 7,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3246296000000,
+     "area_m2": 8271.49
+    },
+    {
+     "b": 4,
+     "lower": 4516966223225,
+     "lower_dwell": 2801099107299,
+     "lower_long": 3175616107299,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2200606000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1641600000000,
+     "lower_long": 1882164289598,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6314579000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3285514779415,
+     "lower_dwell": 1728000000000,
+     "lower_long": 2092296792549,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 6610691000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4758014699027,
+     "lower_dwell": 3279545018287,
+     "lower_long": 3650825018287,
+     "forced": 5,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 1689522000000,
+     "area_m2": 6259.82
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2562134852262,
+     "lower_long": 2943955852262,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 9250554000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB++",
+   "seed": 202,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2102469000000,
+     "lower_long": 2476986000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 914118000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4565447986673,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2813637472933,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3492517000000,
+     "area_m2": 8918.85
+    },
+    {
+     "b": 4,
+     "lower": 4820180274416,
+     "lower_dwell": 2662193274416,
+     "lower_long": 3036710274416,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1049390000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1803642380348,
+     "lower_long": 2185459380348,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6735299000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3245932430611,
+     "lower_dwell": 1908372012555,
+     "lower_long": 2279652012555,
+     "forced": 13,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 7506986000000,
+     "area_m2": 11269.88
+    },
+    {
+     "b": 7,
+     "lower": 4799939667362,
+     "lower_dwell": 3297707796780,
+     "lower_long": 3668987796780,
+     "forced": 5,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 1693622000000,
+     "area_m2": 6259.82
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2504266652015,
+     "lower_long": 2878893652015,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 7972329000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB++",
+   "seed": 303,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2096079000000,
+     "lower_long": 2470596000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2155782000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4407048842736,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2798037576815,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3571197000000,
+     "area_m2": 8918.85
+    },
+    {
+     "b": 4,
+     "lower": 4660754544664,
+     "lower_dwell": 2619046893703,
+     "lower_long": 2993563893703,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1603798000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2046589713204,
+     "lower_long": 2421212713204,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6288475000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 2966842677803,
+     "lower_dwell": 1806610341749,
+     "lower_long": 2177890341749,
+     "forced": 13,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 9096041000000,
+     "area_m2": 11269.88
+    },
+    {
+     "b": 7,
+     "lower": 4596635586890,
+     "lower_dwell": 3213107768843,
+     "lower_long": 3584387768843,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2928152000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2799888702906,
+     "lower_long": 3174515702906,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 8000409000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB++",
+   "seed": 404,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1576539000000,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2476950000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4514961080161,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2719951511494,
+     "forced": 6,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3016727000000,
+     "area_m2": 6907.29
+    },
+    {
+     "b": 4,
+     "lower": 4658780865571,
+     "lower_dwell": 2490300224625,
+     "lower_long": 2872011224625,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2324422000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1641600000000,
+     "lower_long": 1939929475754,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6527115000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3329640197044,
+     "lower_dwell": 1854905605373,
+     "lower_long": 2226185605373,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 6616659000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4660486243929,
+     "lower_dwell": 3059664111353,
+     "lower_long": 3430944111353,
+     "forced": 6,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2385869000000,
+     "area_m2": 7665.64
+    },
+    {
+     "b": 8,
+     "lower": 3483088243929,
+     "lower_dwell": 3108461243929,
+     "lower_long": 3483088243929,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 7547829000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "CSCO_PGB++",
+   "seed": 505,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1720531418744,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2069798000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 3,
+     "lower": 4521295007165,
+     "lower_dwell": 3888000000000,
+     "lower_long": 2769582484031,
+     "forced": 9,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 3984680000000,
+     "area_m2": 10281.68
+    },
+    {
+     "b": 4,
+     "lower": 4962019299329,
+     "lower_dwell": 2927261842994,
+     "lower_long": 3301778842994,
+     "forced": 2,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 33282000000,
+     "area_m2": 2740.36
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1474317539152,
+     "lower_long": 1856028539152,
+     "forced": 8,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 6584675000000,
+     "area_m2": 7439.37
+    },
+    {
+     "b": 6,
+     "lower": 3308034169032,
+     "lower_dwell": 1893042247020,
+     "lower_long": 2264322247020,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 6021611000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4514662700451,
+     "lower_dwell": 2823064159914,
+     "lower_long": 3194344159914,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3218512000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3176111000000,
+     "lower_dwell": 2432033980205,
+     "lower_long": 2806660980205,
+     "forced": 15,
+     "forced_long": 2,
+     "forced_zero": 2,
+     "forced_dwell": 8455119000000,
+     "area_m2": 14196.95
+    }
+   ]
+  },
+  {
+   "policy": "LEGACY_BEAM",
+   "seed": 17,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1411844577097,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3376583189734,
+     "lower_long": 3751100189734,
+     "forced": 3,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1041690000000,
+     "area_m2": 3573.24
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3727826916524,
+     "lower_long": 4109537916524,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 303075000000,
+     "area_m2": 5468.75
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1382400000000,
+     "lower_long": 1448033660196,
+     "forced": 6,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 2213665000000,
+     "area_m2": 5432.69
+    },
+    {
+     "b": 6,
+     "lower": 3984603289121,
+     "lower_dwell": 3613323289121,
+     "lower_long": 3984603289121,
+     "forced": 6,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2055985000000,
+     "area_m2": 5332.71
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3893917319814,
+     "lower_long": 4265197319814,
+     "forced": 5,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 1554927000000,
+     "area_m2": 6259.82
+    },
+    {
+     "b": 8,
+     "lower": 4021167269110,
+     "lower_dwell": 3646540269110,
+     "lower_long": 4021167269110,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "LEGACY_BEAM",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1527313577097,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 2851425402657,
+     "lower_long": 3231555402657,
+     "forced": 2,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 876449000000,
+     "area_m2": 2866.36
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3728239935565,
+     "lower_long": 4102756935565,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 602910000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2083661035411,
+     "lower_long": 2458284035411,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 0,
+     "forced_dwell": 162520000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 3698815628274,
+     "lower_dwell": 3327535628274,
+     "lower_long": 3698815628274,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3782882000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4855883745760,
+     "lower_dwell": 4441595713773,
+     "lower_long": 4812875713773,
+     "forced": 5,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 815117000000,
+     "area_m2": 6259.82
+    },
+    {
+     "b": 8,
+     "lower": 3838969168185,
+     "lower_dwell": 3464342168185,
+     "lower_long": 3838969168185,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "LEGACY_BEAM",
+   "seed": 73,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2290962000000,
+     "lower_long": 2672779000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3240715959859,
+     "lower_long": 3615232959859,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1760362000000,
+     "area_m2": 4244.75
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3789949690079,
+     "lower_long": 4171660690079,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 227683000000,
+     "area_m2": 5468.75
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1382400000000,
+     "lower_long": 1692736218519,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 0,
+     "forced_dwell": 1057420000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 3274055075539,
+     "lower_dwell": 2902775075539,
+     "lower_long": 3274055075539,
+     "forced": 10,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 6838922000000,
+     "area_m2": 9244.17
+    },
+    {
+     "b": 7,
+     "lower": 4746703125551,
+     "lower_dwell": 4375423125551,
+     "lower_long": 4746703125551,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2406113000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 4091414159882,
+     "lower_dwell": 3716787159882,
+     "lower_long": 4091414159882,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "LEGACY_BEAM",
+   "seed": 101,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2308333139354,
+     "lower_long": 2682956139354,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3225306289486,
+     "lower_long": 3599823289486,
+     "forced": 5,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 2552857000000,
+     "area_m2": 5537.11
+    },
+    {
+     "b": 4,
+     "lower": 4530537973680,
+     "lower_dwell": 4150102973680,
+     "lower_long": 4524619973680,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2261836504269,
+     "lower_long": 2636459504269,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 6,
+     "lower": 5126632219251,
+     "lower_dwell": 4755352219251,
+     "lower_long": 5126632219251,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 375840000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4381890715941,
+     "lower_dwell": 4010610715941,
+     "lower_long": 4381890715941,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4028195000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3940075118772,
+     "lower_dwell": 3565448118772,
+     "lower_long": 3940075118772,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "LEGACY_BEAM",
+   "seed": 202,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1511778577097,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3189739608241,
+     "lower_long": 3564362608241,
+     "forced": 3,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 941103000000,
+     "area_m2": 3573.24
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3714576081795,
+     "lower_long": 4089093081795,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 318415000000,
+     "area_m2": 5468.75
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1438485634180,
+     "lower_long": 1636280139551,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 1774144000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 4032054630286,
+     "lower_dwell": 3660774630286,
+     "lower_long": 4032054630286,
+     "forced": 6,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2044315000000,
+     "area_m2": 5332.71
+    },
+    {
+     "b": 7,
+     "lower": 4428871365769,
+     "lower_dwell": 4057591365769,
+     "lower_long": 4428871365769,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3216958000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3808237773201,
+     "lower_dwell": 3433610773201,
+     "lower_long": 3808237773201,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "LEGACY_BEAM",
+   "seed": 303,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1514223577097,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3479841275022,
+     "lower_long": 3854358275022,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1848678000000,
+     "area_m2": 4244.75
+    },
+    {
+     "b": 4,
+     "lower": 4446659525408,
+     "lower_dwell": 3974400461881,
+     "lower_long": 4348917461881,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2255510790037,
+     "lower_long": 2630027790037,
+     "forced": 6,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 2281789000000,
+     "area_m2": 5432.69
+    },
+    {
+     "b": 6,
+     "lower": 3963342109825,
+     "lower_dwell": 3592062109825,
+     "lower_long": 3963342109825,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 2621554000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3756448855583,
+     "lower_long": 4127728855583,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4189573000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3987002681068,
+     "lower_dwell": 3612375681068,
+     "lower_long": 3987002681068,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "LEGACY_BEAM",
+   "seed": 404,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1521519577097,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3063651438628,
+     "lower_long": 3438274438628,
+     "forced": 3,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1066647000000,
+     "area_m2": 3573.24
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3677293612696,
+     "lower_long": 4051810612696,
+     "forced": 8,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1406854000000,
+     "area_m2": 10906.45
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1694008571781,
+     "lower_long": 2068631571781,
+     "forced": 6,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 3129589000000,
+     "area_m2": 5432.69
+    },
+    {
+     "b": 6,
+     "lower": 3670358286883,
+     "lower_dwell": 3299078286883,
+     "lower_long": 3670358286883,
+     "forced": 8,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4708371000000,
+     "area_m2": 7426.48
+    },
+    {
+     "b": 7,
+     "lower": 4607059256908,
+     "lower_dwell": 4235779256908,
+     "lower_long": 4607059256908,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3067046000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3888638265619,
+     "lower_dwell": 3506817265619,
+     "lower_long": 3888638265619,
+     "forced": 2,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 278312000000,
+     "area_m2": 2104.34
+    }
+   ]
+  },
+  {
+   "policy": "LEGACY_BEAM",
+   "seed": 505,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 1555200000000,
+     "lower_long": 1522839577097,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3128735996929,
+     "lower_long": 3503252996929,
+     "forced": 3,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1157523000000,
+     "area_m2": 3573.24
+    },
+    {
+     "b": 4,
+     "lower": 4354863000000,
+     "lower_dwell": 3799072427397,
+     "lower_long": 4173589427397,
+     "forced": 2,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 1162000000,
+     "area_m2": 2740.36
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1382400000000,
+     "lower_long": 1468843746530,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 0,
+     "forced_dwell": 1375716000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 3771828032748,
+     "lower_dwell": 3400548032748,
+     "lower_long": 3771828032748,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3925094000000,
+     "area_m2": 5667.82
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3726006194393,
+     "lower_long": 4097286194393,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3907361000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3621039266930,
+     "lower_dwell": 3246412266930,
+     "lower_long": 3621039266930,
+     "forced": 2,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 511292000000,
+     "area_m2": 2104.34
+    }
+   ]
+  },
+  {
+   "policy": "PR",
+   "seed": 17,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2390017490069,
+     "lower_long": 2764640490069,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4392016730455,
+     "lower_dwell": 3721838730455,
+     "lower_long": 4096355730455,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 4,
+     "lower": 4750941974904,
+     "lower_dwell": 4246935974904,
+     "lower_long": 4621452974904,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1880732758058,
+     "lower_long": 2255355758058,
+     "forced": 6,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 2135917000000,
+     "area_m2": 5432.69
+    },
+    {
+     "b": 6,
+     "lower": 5214472299196,
+     "lower_dwell": 4843192299196,
+     "lower_long": 5214472299196,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 0,
+     "forced_dwell": 325867000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3652712730516,
+     "lower_long": 4023992730516,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4501626000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3827685780760,
+     "lower_dwell": 3453058780760,
+     "lower_long": 3827685780760,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "PR",
+   "seed": 42,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2261371493433,
+     "lower_long": 2635888493433,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4612036316012,
+     "lower_dwell": 4153481648151,
+     "lower_long": 4527998648151,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 4,
+     "lower": 4807914331065,
+     "lower_dwell": 4218320331065,
+     "lower_long": 4599689331065,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2439200185926,
+     "lower_long": 2813823185926,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 0,
+     "forced_dwell": 1391604000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 4825592096728,
+     "lower_dwell": 4454312096728,
+     "lower_long": 4825592096728,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 706861000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3804688529355,
+     "lower_long": 4175968529355,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4373512000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3372903086475,
+     "lower_dwell": 2998276086475,
+     "lower_long": 3372903086475,
+     "forced": 2,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 423028000000,
+     "area_m2": 2104.34
+    }
+   ]
+  },
+  {
+   "policy": "PR",
+   "seed": 73,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2422750000000,
+     "lower_long": 2797373000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4481930376696,
+     "lower_dwell": 4006103376696,
+     "lower_long": 4380620376696,
+     "forced": 1,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 24521000000,
+     "area_m2": 1808.68
+    },
+    {
+     "b": 4,
+     "lower": 4772368120059,
+     "lower_dwell": 4172648778316,
+     "lower_long": 4554359778316,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2615764112189,
+     "lower_long": 2990387112189,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 6,
+     "lower": 5051222801579,
+     "lower_dwell": 4679942801579,
+     "lower_long": 5051222801579,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 495754000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3889092000439,
+     "lower_long": 4260372000439,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3362460000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3988500059514,
+     "lower_dwell": 3606679059514,
+     "lower_long": 3988500059514,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "PR",
+   "seed": 101,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2280620000000,
+     "lower_long": 2655243000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4494881743374,
+     "lower_dwell": 3804926434605,
+     "lower_long": 4179443434605,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 4,
+     "lower": 4856046783446,
+     "lower_dwell": 4298279783446,
+     "lower_long": 4672796783446,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1978757608292,
+     "lower_long": 2353380608292,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 4,
+     "forced_dwell": 1804424000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 5123531469394,
+     "lower_dwell": 4752251469394,
+     "lower_long": 5123531469394,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 414834000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3936915370931,
+     "lower_long": 4308195370931,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4504279000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3838176123946,
+     "lower_dwell": 3456355123946,
+     "lower_long": 3838176123946,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "PR",
+   "seed": 202,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2277798493433,
+     "lower_long": 2652315493433,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4494209800918,
+     "lower_dwell": 3974627800918,
+     "lower_long": 4349250800918,
+     "forced": 1,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 30827000000,
+     "area_m2": 1808.68
+    },
+    {
+     "b": 4,
+     "lower": 4755567175716,
+     "lower_dwell": 4218779175716,
+     "lower_long": 4593296175716,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 1771162164320,
+     "lower_long": 2145679164320,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 0,
+     "forced_dwell": 866784000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 4804598735146,
+     "lower_dwell": 4433318735146,
+     "lower_long": 4804598735146,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 733617000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3622107157470,
+     "lower_long": 3993387157470,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4240904000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3779398764938,
+     "lower_dwell": 3397577764938,
+     "lower_long": 3779398764938,
+     "forced": 2,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 241236000000,
+     "area_m2": 2104.34
+    }
+   ]
+  },
+  {
+   "policy": "PR",
+   "seed": 303,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2497328000000,
+     "lower_long": 2871951000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4568471455941,
+     "lower_dwell": 4047929455941,
+     "lower_long": 4422446455941,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 4,
+     "lower": 4728630157209,
+     "lower_dwell": 4173441157209,
+     "lower_long": 4547958157209,
+     "forced": 4,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 330795000000,
+     "area_m2": 5468.75
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2181015171315,
+     "lower_long": 2558983171315,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 0,
+     "forced_dwell": 767664000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 4948948571143,
+     "lower_dwell": 4577668571143,
+     "lower_long": 4948948571143,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 593283000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4622307848640,
+     "lower_dwell": 4251027848640,
+     "lower_long": 4622307848640,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3108360000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3876219060224,
+     "lower_dwell": 3501592060224,
+     "lower_long": 3876219060224,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    }
+   ]
+  },
+  {
+   "policy": "PR",
+   "seed": 404,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2472735000000,
+     "lower_long": 2847358000000,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4354619000000,
+     "lower_dwell": 3651340539197,
+     "lower_long": 4025857539197,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 4,
+     "lower": 4855138073042,
+     "lower_dwell": 4297357325295,
+     "lower_long": 4671874325295,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2119630051005,
+     "lower_long": 2494147051005,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 0,
+     "forced_dwell": 1196252000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 5072791894121,
+     "lower_dwell": 4701511894121,
+     "lower_long": 5072791894121,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 467538000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 2746514472355,
+     "lower_long": 3117794472355,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 3775229000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3832659638391,
+     "lower_dwell": 3450838638391,
+     "lower_long": 3832659638391,
+     "forced": 2,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 186792000000,
+     "area_m2": 2104.34
+    }
+   ]
+  },
+  {
+   "policy": "PR",
+   "seed": 505,
+   "stages": [
+    {
+     "b": 1,
+     "lower": 5219643000000,
+     "lower_dwell": 1296000000000,
+     "lower_long": 0,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 2,
+     "lower": 4355643000000,
+     "lower_dwell": 2320544083810,
+     "lower_long": 2695167083810,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 3,
+     "lower": 4628304748505,
+     "lower_dwell": 3635711748505,
+     "lower_long": 4010228748505,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 4,
+     "lower": 4753458302583,
+     "lower_dwell": 4230669302583,
+     "lower_long": 4605186302583,
+     "forced": 0,
+     "forced_long": 0,
+     "forced_zero": 0,
+     "forced_dwell": 0,
+     "area_m2": 0.0
+    },
+    {
+     "b": 5,
+     "lower": 3176093000000,
+     "lower_dwell": 2304001860912,
+     "lower_long": 2678518860912,
+     "forced": 4,
+     "forced_long": 4,
+     "forced_zero": 0,
+     "forced_dwell": 1442832000000,
+     "area_m2": 4208.69
+    },
+    {
+     "b": 6,
+     "lower": 4937552091024,
+     "lower_dwell": 4566272091024,
+     "lower_long": 4937552091024,
+     "forced": 1,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 607047000000,
+     "area_m2": 806.6
+    },
+    {
+     "b": 7,
+     "lower": 4355683000000,
+     "lower_dwell": 3740216691208,
+     "lower_long": 4111496691208,
+     "forced": 7,
+     "forced_long": 1,
+     "forced_zero": 1,
+     "forced_dwell": 4497069000000,
+     "area_m2": 9065.75
+    },
+    {
+     "b": 8,
+     "lower": 3401833749987,
+     "lower_dwell": 2796213178392,
+     "lower_long": 3170840178392,
+     "forced": 2,
+     "forced_long": 2,
+     "forced_zero": 0,
+     "forced_dwell": 318688000000,
+     "area_m2": 2104.34
+    }
+   ]
+  }
+ ]
+}

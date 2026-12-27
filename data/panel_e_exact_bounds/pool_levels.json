@@ -1,0 +1,74 @@
+[
+ {
+  "pool": 1,
+  "fixed_us": 4406400000000,
+  "fixed_or_one_us": 4410507000000,
+  "physical_us": 4410757000000
+ },
+ {
+  "pool": 2,
+  "fixed_us": 4406400000000,
+  "fixed_or_one_us": 4410507000000,
+  "physical_us": 4410757000000
+ },
+ {
+  "pool": 3,
+  "fixed_us": 4406400000000,
+  "fixed_or_one_us": 4410507000000,
+  "physical_us": 4410757000000
+ },
+ {
+  "pool": 4,
+  "fixed_us": 8938692469363,
+  "fixed_or_one_us": 10158904469363,
+  "physical_us": 10159727469363
+ },
+ {
+  "pool": 5,
+  "fixed_us": 14361908828177,
+  "fixed_or_one_us": 15501626828177,
+  "physical_us": 15501626828177
+ },
+ {
+  "pool": 6,
+  "fixed_us": 20389146844117,
+  "fixed_or_one_us": 21228435163417,
+  "physical_us": 21228769844895
+ },
+ {
+  "pool": 7,
+  "fixed_us": 20389146844117,
+  "fixed_or_one_us": 21228435163417,
+  "physical_us": 21228769844895
+ },
+ {
+  "pool": 8,
+  "fixed_us": 23293276134439,
+  "fixed_or_one_us": 25128014134439,
+  "physical_us": 25159155134439
+ },
+ {
+  "pool": 9,
+  "fixed_us": 28707855116178,
+  "fixed_or_one_us": 28707855116178,
+  "physical_us": 28707855116178
+ },
+ {
+  "pool": 10,
+  "fixed_us": 33313889107181,
+  "fixed_or_one_us": 33313889107181,
+  "physical_us": 33313889107181
+ },
+ {
+  "pool": 11,
+  "fixed_us": 33313889107181,
+  "fixed_or_one_us": 33313889107181,
+  "physical_us": 33313889107181
+ },
+ {
+  "pool": 12,
+  "fixed_us": 37362270471482,
+  "fixed_or_one_us": 37362270471482,
+  "physical_us": 37362270471482
+ }
+]

@@ -1,0 +1,66 @@
+{
+  "schema": "programme-exceptions/1",
+  "incomplete_nominal": {
+    "A_s101_LEGACY_FULL": "outer_timeout",
+    "A_s17_LEGACY_FULL": "outer_timeout",
+    "A_s202_LEGACY_FULL": "outer_timeout",
+    "A_s303_CSCO++": "process_failed",
+    "A_s42_GA": "outer_timeout",
+    "A_s42_LEGACY_FULL": "outer_timeout",
+    "A_s42_SA": "outer_timeout",
+    "A_s73_CSCO_PGB++": "process_failed",
+    "A_s73_LEGACY_FULL": "outer_timeout"
+  },
+  "disruption_round_progress": {
+    "rounds_checked": 120,
+    "units": "whole seconds relative to disruption onset, as reported by the simulation",
+    "scope": "All idle advances sharing the configuration and round number of disclosure. An advance can end before disclosure.",
+    "idle_advances": [
+      {
+        "tag": "C_S1_crane48h_s202_CSCO++",
+        "start_s": -1825,
+        "end_s": 61266
+      },
+      {
+        "tag": "C_S1_crane48h_s202_CSCO_PGB++",
+        "start_s": -196851,
+        "end_s": 46008
+      },
+      {
+        "tag": "C_S1_crane48h_s303_CSCO_PGB++",
+        "start_s": 12163,
+        "end_s": 53025
+      },
+      {
+        "tag": "C_S2_delay5d_s17_CSCO++",
+        "start_s": -7662,
+        "end_s": 47337
+      },
+      {
+        "tag": "C_S2_delay5d_s202_CSCO_PGB++",
+        "start_s": -148202,
+        "end_s": 39612
+      },
+      {
+        "tag": "C_S2_delay5d_s73_CSCO++",
+        "start_s": -1261,
+        "end_s": 3928
+      },
+      {
+        "tag": "C_S3_compound_s202_CSCO++",
+        "start_s": -1825,
+        "end_s": 61266
+      },
+      {
+        "tag": "C_S3_compound_s202_CSCO_PGB++",
+        "start_s": -196851,
+        "end_s": 46008
+      },
+      {
+        "tag": "C_S3_compound_s404_CSCO_PGB++",
+        "start_s": -200105,
+        "end_s": 23078
+      }
+    ]
+  }
+}
